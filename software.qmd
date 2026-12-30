@@ -1,5 +1,6 @@
 ---
 title: "Software"
+pagetitle: "R Packages for Biodiversity Data: BIEN, TNRS, GNRS, S4DM & More"
 description: "R packages from the Maitner Lab at USF St. Petersburg for accessing and cleaning biodiversity data (BIEN, TNRS, GNRS, NSR, GVS), species distribution modeling (S4DM), plant trait analysis, and Open Science."
 ---
 

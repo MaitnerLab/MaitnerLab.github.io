@@ -1,5 +1,6 @@
 ---
 title: "Research"
+pagetitle: "Research: Biodiversity, Climate Change, Plant Traits & Open Data"
 subtitle: "Biodiversity, global change, and open data at USF St. Petersburg"
 description: "The Maitner Lab builds open biodiversity data and tools to forecast climate risks to species, map rare and poorly known species, and understand plant functional traits from plots to the planet."
 ---

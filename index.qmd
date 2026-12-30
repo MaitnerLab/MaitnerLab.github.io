@@ -19,9 +19,22 @@ listing:
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ResearchOrganization",
+  "@type": "WebSite",
   "name": "Maitner Lab",
+  "alternateName": ["Maitner Lab at USF", "Maitner Lab at USF St. Petersburg"],
+  "url": "https://maitnerlab.github.io/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ResearchOrganization",
+  "@id": "https://maitnerlab.github.io/#lab",
+  "name": "Maitner Lab",
+  "alternateName": "Maitner Lab at USF",
   "url": "https://maitnerlab.github.io/",
+  "knowsAbout": ["Biodiversity", "Macroecology", "Plant functional traits", "Conservation biology", "Climate change impacts on biodiversity", "Species distribution modeling", "Biodiversity informatics", "Open Science"],
+  "address": {"@type": "PostalAddress", "addressLocality": "St. Petersburg", "addressRegion": "FL", "addressCountry": "US"},
   "description": "Research lab studying biodiversity patterns, plant traits, conservation, and Open Science.",
   "parentOrganization": {
     "@type": "CollegeOrUniversity",
@@ -35,6 +48,7 @@ listing:
     "affiliation": "University of South Florida St. Petersburg",
     "url": "https://maitnerlab.github.io/people.html",
     "sameAs": [
+      "https://orcid.org/0000-0002-2118-9880",
       "https://bmaitner.github.io/",
       "https://scholar.google.com/citations?user=GVb9deIAAAAJ",
       "https://github.com/bmaitner",

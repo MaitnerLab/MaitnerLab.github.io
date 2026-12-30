@@ -219,6 +219,7 @@ def main():
     lines = [
         "---",
         'title: "Publications"',
+        'pagetitle: "Publications: Biodiversity, Macroecology, Plant Traits & Conservation"',
         'description: "Publications from the Maitner Lab at the University of South Florida – '
         'St. Petersburg: peer-reviewed papers, preprints, R packages, and datasets on '
         'biodiversity, plant traits, macroecology, conservation, and Open Science."',

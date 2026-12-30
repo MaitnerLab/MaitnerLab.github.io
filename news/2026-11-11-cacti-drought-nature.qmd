@@ -4,7 +4,33 @@ date: 2026-11-11
 description: "Postdoc Mich Pillet's new study in Nature finds that accounting for severe drought sharply increases projected losses for cacti, with coverage from Nature, Wired, Grist, Inside Climate News, and outlets around the world."
 categories: [publication, media coverage]
 image: images/key-tree-cactus-pillet.jpg
+pagetitle: "Severe drought raises the extinction risk of cacti: new study in Nature"
 ---
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Severe drought raises the extinction risk of cacti: new study in Nature",
+  "description": "Postdoc Mich Pillet's new study in Nature finds that accounting for severe drought sharply increases projected losses for cacti.",
+  "datePublished": "2026-11-11",
+  "image": [
+    "https://maitnerlab.github.io/news/images/key-tree-cactus-pillet.jpg",
+    "https://maitnerlab.github.io/news/images/cactus-richness-change-map.jpg"
+  ],
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2026-11-11-cacti-drought-nature.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "Severe drought and warming increase the extinction risk of cacti",
+    "sameAs": "https://doi.org/10.1038/s41586-026-11265-1",
+    "isPartOf": {"@type": "Periodical", "name": "Nature"}
+  }
+}
+</script>
+```
 
 A new study led by lab postdoc [Mich Pillet](../people.qmd#michiel-mich-pillet), with Brian Maitner and colleagues, is now out in *Nature*: [Severe drought and warming increase the extinction risk of cacti](https://doi.org/10.1038/s41586-026-11265-1).
 

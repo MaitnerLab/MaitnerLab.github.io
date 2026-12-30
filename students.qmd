@@ -1,5 +1,6 @@
 ---
 title: "Prospective Students"
+pagetitle: "Graduate Students in Ecology & Conservation Biology at USF St. Petersburg"
 subtitle: "Graduate and undergraduate research in ecology at USF St. Petersburg"
 description: "Join the Maitner Lab at the University of South Florida – St. Petersburg. We're recruiting graduate students in conservation biology and ecology interested in biodiversity, plant ecology, data science, and global change."
 ---

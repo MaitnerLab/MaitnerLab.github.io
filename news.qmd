@@ -1,5 +1,6 @@
 ---
 title: "News"
+pagetitle: "Lab News: New Papers & Media Coverage"
 description: "News from the Maitner Lab at USF St. Petersburg: new papers, media coverage, and lab happenings."
 listing:
   contents: news

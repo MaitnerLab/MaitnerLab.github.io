@@ -1,8 +1,77 @@
 ---
 title: "Lab Members"
 description: "Meet the members of the Maitner Lab at the University of South Florida – St. Petersburg: faculty, postdocs, and graduate students working on biodiversity, plant ecology, and conservation."
+pagetitle: "People: Brian Maitner & Lab Members at USF St. Petersburg"
 from: markdown+emoji
 ---
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://maitnerlab.github.io/people.html#brian-maitner",
+      "name": "Brian Maitner",
+      "jobTitle": "Assistant Professor of Global Change",
+      "image": "https://maitnerlab.github.io/assets/images/brian-maitner.jpg",
+      "url": "https://maitnerlab.github.io/people.html#brian-maitner",
+      "affiliation": {"@type": "CollegeOrUniversity", "name": "University of South Florida St. Petersburg"},
+      "worksFor": {"@id": "https://maitnerlab.github.io/#lab"},
+      "knowsAbout": ["Macroecology", "Community ecology", "Biodiversity", "Plant functional traits", "Conservation", "Biodiversity informatics", "Open Science"],
+      "sameAs": [
+        "https://orcid.org/0000-0002-2118-9880",
+        "https://bmaitner.github.io/",
+        "https://scholar.google.com/citations?user=GVb9deIAAAAJ",
+        "https://www.usf.edu/arts-sciences/departments/ib/people/faculty/brian-maitner.aspx",
+        "https://github.com/bmaitner",
+        "https://www.researchgate.net/profile/Brian-Maitner",
+        "https://bsky.app/profile/maitner.bsky.social",
+        "https://x.com/BrianMaitner"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://maitnerlab.github.io/people.html#michiel-mich-pillet",
+      "name": "Michiel Pillet",
+      "alternateName": "Mich Pillet",
+      "jobTitle": "Postdoctoral Research Scholar",
+      "image": "https://maitnerlab.github.io/assets/images/michiel-pillet.jpg",
+      "url": "https://maitnerlab.github.io/people.html#michiel-mich-pillet",
+      "affiliation": {"@type": "CollegeOrUniversity", "name": "University of South Florida"},
+      "worksFor": {"@id": "https://maitnerlab.github.io/#lab"},
+      "knowsAbout": ["Conservation ecology", "Climate change impacts on biodiversity", "Cacti and succulents", "Species distribution modeling"],
+      "sameAs": [
+        "https://scholar.google.com/citations?user=Y7Y2MxsAAAAJ",
+        "https://mdpillet.github.io/Website/",
+        "https://github.com/mdpillet"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://maitnerlab.github.io/people.html#mac-grosscup",
+      "name": "Mac Grosscup",
+      "jobTitle": "Master's Student, Conservation Biology",
+      "image": "https://maitnerlab.github.io/assets/images/mac-grosscup.jpg",
+      "url": "https://maitnerlab.github.io/people.html#mac-grosscup",
+      "affiliation": {"@type": "CollegeOrUniversity", "name": "University of South Florida St. Petersburg"},
+      "worksFor": {"@id": "https://maitnerlab.github.io/#lab"}
+    },
+    {
+      "@type": "Person",
+      "@id": "https://maitnerlab.github.io/people.html#alyssa-diodato",
+      "name": "Alyssa Diodato",
+      "jobTitle": "Master's Student, Conservation Biology",
+      "image": "https://maitnerlab.github.io/assets/images/alyssa-diodato.jpg",
+      "url": "https://maitnerlab.github.io/people.html#alyssa-diodato",
+      "affiliation": {"@type": "CollegeOrUniversity", "name": "University of South Florida St. Petersburg"},
+      "worksFor": {"@id": "https://maitnerlab.github.io/#lab"}
+    }
+  ]
+}
+</script>
+```
 
 ## Brian Maitner
 

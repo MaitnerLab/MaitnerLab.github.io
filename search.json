@@ -70,6 +70,97 @@
     "text": "Get involved\nFor a full list of our papers, preprints, and datasets, see Publications; for our R packages, see Software. Want to work on these questions? See Prospective Students."
   },
   {
+    "objectID": "people.html",
+    "href": "people.html",
+    "title": "Lab Members",
+    "section": "",
+    "text": "Academic stuff\nI’m an Assistant Professor of Global Change in the Integrative Biology Department at the University of South Florida - St. Petersburg. I’m a macroecologist and community ecologist who works across taxa (primarily focusing on plants and terrestrial vertebrates) using both ecological and evolutionary approaches with strong informatics and computational components. I’m a big believer in working collaboratively, which benefits from the integration of diverse perspectives and multiple skill sets.\n\nEmail: bmaitner@usf.edu\nPersonal website\nCV\nBluesky @maitner.bsky.social\nTwitter @BrianMaitner\nResearchGate\nGoogle Scholar\nGithub\n\nNon-academic stuff\nOutside of work I’m an avid reader (golden age sci-fi, classic literature, philosophy, comic books, etc.) and toy fan (action figures and Legos), and I enjoy a wide variety of music and movies (particularly from the 80s).\n\nDiscogs\nLetterboxd"
+  },
+  {
+    "objectID": "people.html#brian-maitner",
+    "href": "people.html#brian-maitner",
+    "title": "Lab Members",
+    "section": "",
+    "text": "Academic stuff\nI’m an Assistant Professor of Global Change in the Integrative Biology Department at the University of South Florida - St. Petersburg. I’m a macroecologist and community ecologist who works across taxa (primarily focusing on plants and terrestrial vertebrates) using both ecological and evolutionary approaches with strong informatics and computational components. I’m a big believer in working collaboratively, which benefits from the integration of diverse perspectives and multiple skill sets.\n\nEmail: bmaitner@usf.edu\nPersonal website\nCV\nBluesky @maitner.bsky.social\nTwitter @BrianMaitner\nResearchGate\nGoogle Scholar\nGithub\n\nNon-academic stuff\nOutside of work I’m an avid reader (golden age sci-fi, classic literature, philosophy, comic books, etc.) and toy fan (action figures and Legos), and I enjoy a wide variety of music and movies (particularly from the 80s).\n\nDiscogs\nLetterboxd"
+  },
+  {
+    "objectID": "people.html#michiel-mich-pillet",
+    "href": "people.html#michiel-mich-pillet",
+    "title": "Lab Members",
+    "section": "Michiel (Mich) Pillet",
+    "text": "Michiel (Mich) Pillet\n\n\n\n\n\nAcademic stuff\nI’m a Postdoctoral Research Scholar in the Department of Integrative Biology at the University of South Florida and an Associate Researcher in the Department of Ecology and Evolutionary Biology at the University of Arizona. I consider myself a conservation ecologist specializing in climate change impacts on biodiversity, with a focus on cacti and succulents. My research integrates ecological theory, evolutionary approaches, species distribution modeling, and other quantitative methods to inform conservation planning and policy. I collaborate widely with academic partners and conservation stakeholders, and believe strongly in the importance of public engagement and science communication.\n\nEmail: mdpillet@gmail.com\nGoogle Scholar\nWebsite (bit outdated)\nCV\nGitHub\n\nNon-academic stuff\nI’m obsessed with cacti, objectively the best plant family. I also operate a conservation nursery, Prickly Prospects."
+  },
+  {
+    "objectID": "people.html#mac-grosscup",
+    "href": "people.html#mac-grosscup",
+    "title": "Lab Members",
+    "section": "Mac Grosscup",
+    "text": "Mac Grosscup\n\n\n\n\n\nAcademic stuff\nI am a Master’s Student in the Conservation Biology program at the University of South Florida – St. Petersburg. Plant ecology is one of my primary scientific interests, specifically in the Neotropics. I am curious about how plants broadly respond to global change, as well as how rare or underrepresented taxa reappear after disturbance events. I am particularly interested in examining these phenomena through the lens of trait evolution.\n\nEmail: jgrosscup@usf.edu\n\nOutside of the Lab\nI have an extensive collection of tropical epiphytes from families like Araceae, Orchidaceae, and Apocynaceae. I also love cooking recipes from many different global cuisines!"
+  },
+  {
+    "objectID": "people.html#alyssa-diodato",
+    "href": "people.html#alyssa-diodato",
+    "title": "Lab Members",
+    "section": "Alyssa Diodato",
+    "text": "Alyssa Diodato\n\n\n\n\n\nAcademic stuff\nI’m a Master’s Student in Conservation Biology at the University of South Florida- St. Petersburg. I have a strong background in horticulture for the purpose of habitat restoration, and an interest in plant ecology insights that can be applied to practice. I am interested in how climate change or land use patterns may affect suitable habitat ranges as well as looking at specific responses in plants themselves, such as germination time. I hope my work can someday provide practitioners with better insights to create more resilient ecosystems.\n\nEmail: adiodato@usf.edu\n\nOutside of the Lab\nI love playing DND with friends, doing anything creative with my hands, and watching animated shows and movies. The temperate forests of the Northeast United States and the landscapes of Ireland both have a special place in my heart."
+  },
+  {
+    "objectID": "news.html",
+    "href": "news.html",
+    "title": "News",
+    "section": "",
+    "text": "Cacti and severe drought, in Nature\n\n\n\npublication\n\nmedia coverage\n\n\n\n\nPostdoc Mich Pillet’s new study in Nature finds that accounting for severe drought sharply increases projected losses for cacti, with coverage from Nature, Wired, Grist, Inside Climate News, and outlets around the world.\n\n\n\n\n\n\nNovember 11, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "software.html",
+    "href": "software.html",
+    "title": "Software",
+    "section": "",
+    "text": "We develop and maintain R packages for working with biodiversity data: 13 are on CRAN, with more than 631,000 downloads from the RStudio CRAN mirror as of November 2026. CRAN packages install with install.packages(). More code from the lab is on the Maitner Lab GitHub."
+  },
+  {
+    "objectID": "software.html#biodiversity-data-access",
+    "href": "software.html#biodiversity-data-access",
+    "title": "Software",
+    "section": "Biodiversity data access",
+    "text": "Biodiversity data access\n\nBIEN: tools for accessing the Botanical Information and Ecology Network database: plant occurrences, traits, plots, and range maps. CRAN · GitHub · paper\nOpenRange: access open species range maps. CRAN · GitHub\nBIENapi: API access to the BIEN database (in development). GitHub\noccCite (co-developed): querying biodiversity occurrence data with reproducible citation of sources. CRAN · paper"
+  },
+  {
+    "objectID": "software.html#biodiversity-data-cleaning",
+    "href": "software.html#biodiversity-data-cleaning",
+    "title": "Software",
+    "section": "Biodiversity data cleaning",
+    "text": "Biodiversity data cleaning\nR interfaces to the BIEN data-cleaning services:\n\nTNRS: Taxonomic Name Resolution Service, which corrects and standardizes plant names. CRAN · GitHub\nGNRS: Geographic Name Resolution Service, which standardizes country, state, and county names. CRAN · GitHub · paper\nNSR: Native Status Resolver, which flags whether a species is native or introduced in a region. CRAN · GitHub\nGVS: Geocoordinate Validation Service, which checks occurrence coordinates for common errors. CRAN · GitHub"
+  },
+  {
+    "objectID": "software.html#analysis",
+    "href": "software.html#analysis",
+    "title": "Software",
+    "section": "Analysis",
+    "text": "Analysis\n\nS4DM: species distribution modeling with small sample sizes. CRAN · GitHub · paper\ntraitstrap (co-developed): bootstrapping trait distributions from community data. CRAN · GitHub · paper\noccTest (co-developed): characterizing and filtering species occurrence data. GitHub\nwallace (contributor): a modular platform for reproducible modeling of species niches and distributions. CRAN · paper"
+  },
+  {
+    "objectID": "software.html#open-science",
+    "href": "software.html#open-science",
+    "title": "Software",
+    "section": "Open Science",
+    "text": "Open Science\n\nciteR: finds the R packages used in your code so you can cite them (in development). GitHub\nrangeModelMetadata (co-developed): metadata standards for documenting species range models. CRAN · paper"
+  },
+  {
+    "objectID": "software.html#color-palettes",
+    "href": "software.html#color-palettes",
+    "title": "Software",
+    "section": "Color palettes",
+    "text": "Color palettes\nColor palettes for scientific figures, with ggplot2 scales and helpers that screen palettes for color-blind-safe, sequential, or diverging use.\n\nglyospalettes: palettes drawn from Glyos toy colorways. CRAN\ntransformerpalettes: palettes drawn from Transformers toys, cartoons, and comics. CRAN · website"
+  },
+  {
+    "objectID": "news/2026-11-11-cacti-drought-nature.html",
+    "href": "news/2026-11-11-cacti-drought-nature.html",
+    "title": "Cacti and severe drought, in Nature",
+    "section": "",
+    "text": "A new study led by lab postdoc Mich Pillet, with Brian Maitner and colleagues, is now out in Nature: Severe drought and warming increase the extinction risk of cacti.\n\n\n\nKey tree cactus (Pilosocereus robinii) in the Florida Keys, Florida. Photo © Michiel Pillet.\n\n\nMost forecasts of how species will fare under climate change rely on long-term climate averages and leave out extreme events. Cacti are often seen as drought tolerant, but at least 30% of species are already at risk of extinction. The team combined new global data on future severe droughts with nearly 650,000 cactus occurrence records to model 993 cactus species. Models that included severe drought were better supported in 91% of cases, and they changed the picture considerably:\n\nThe share of species projected to lose suitable climatic area rose from 58–61% to 69–72%.\nThe share projected to lose more than four-fifths of their suitable area rose from 1–15% to 25–35%.\nIf species cannot disperse to new areas, 84–85% are projected to lose suitable area.\n\nThe results show that leaving out climate extremes can understate how vulnerable biodiversity is to climate change.\n\n\n\nProjected relative change in cactus species richness across the Americas; values below 1 (brown) mean fewer species. Map from Pillet et al. (2026), Nature.\n\n\nCoverage\nFrom Nature\n\nNature Research Briefing: Cacti are severely threatened by drought in a warming world\nNature Podcast: Too dry for cacti\n\nPress releases\n\nUSF St. Petersburg: New research finds that even cacti are severely threatened in a warmer, drier world\nIUCN: Severe drought worsens climate change forecasts for cacti\nFlorida Museum of Natural History: Cacti can take the heat, but increasingly intense droughts may leave them out to dry\nEurekAlert\n\nIn the news\n\nWired\nInside Climate News\nGrist\nPhys.org\nAZFamily, KVOA, and KJZZ (Arizona)\nThePrint and Down To Earth (India)\nDong-A Science (South Korea)\nDer Tagesspiegel, Die Welt, and Deutschlandfunk Nova (German)\nEl Espectador, National Geographic España, and Diario Siglo XXI (Spanish)\nQuotidiano Nazionale and Fanpage.it (Italian)\nLiFO (Greek)\nAnadolu Agency (Turkish)"
+  },
+  {
     "objectID": "students.html",
     "href": "students.html",
     "title": "Prospective Students",
@@ -133,46 +224,39 @@
     "text": "Our approach\nWe practice Open Science and take a highly collaborative, cooperative approach to research. Students in the lab learn reproducible workflows (especially R and version control) and work with collaborators across institutions and countries. They’re encouraged to develop their own questions, not just work on someone else’s."
   },
   {
-    "objectID": "people.html",
-    "href": "people.html",
-    "title": "Lab Members",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Maitner Lab",
     "section": "",
-    "text": "Academic stuff\nI’m an Assistant Professor of Global Change in the Integrative Biology Department at the University of South Florida - St. Petersburg. I’m a macroecologist and community ecologist who works across taxa (primarily focusing on plants and terrestrial vertebrates) using both ecological and evolutionary approaches with strong informatics and computational components. I’m a big believer in working collaboratively, which benefits from the integration of diverse perspectives and multiple skill sets.\n\nEmail: bmaitner@usf.edu\nPersonal website\nCV\nBluesky @maitner.bsky.social\nTwitter @BrianMaitner\nResearchGate\nGoogle Scholar\nGithub\n\nNon-academic stuff\nOutside of work I’m an avid reader (golden age sci-fi, classic literature, philosophy, comic books, etc.) and toy fan (action figures and Legos), and I enjoy a wide variety of music and movies (particularly from the 80s).\n\nDiscogs\nLetterboxd"
+    "text": "The Maitner Lab is led by Dr. Brian Maitner in the Department of Integrative Biology at the University of South Florida – St. Petersburg. The focus of the lab is (primarily) on topics related to biodiversity, including quantifying and mapping biodiversity, understanding the drivers of biodiversity patterns and how biodiversity may be impacted by global changes, and working on making these findings relevant for decision makers. Work in the lab is open to any group of organisms, but tends to focus on plants (as they account for most of the biomass on Earth and their traits are primary drivers of terrestrial ecosystem functioning). We practice Open Science and take a highly collaborative and cooperative approach to research."
   },
   {
-    "objectID": "people.html#brian-maitner",
-    "href": "people.html#brian-maitner",
-    "title": "Lab Members",
+    "objectID": "index.html#overview",
+    "href": "index.html#overview",
+    "title": "Maitner Lab",
     "section": "",
-    "text": "Academic stuff\nI’m an Assistant Professor of Global Change in the Integrative Biology Department at the University of South Florida - St. Petersburg. I’m a macroecologist and community ecologist who works across taxa (primarily focusing on plants and terrestrial vertebrates) using both ecological and evolutionary approaches with strong informatics and computational components. I’m a big believer in working collaboratively, which benefits from the integration of diverse perspectives and multiple skill sets.\n\nEmail: bmaitner@usf.edu\nPersonal website\nCV\nBluesky @maitner.bsky.social\nTwitter @BrianMaitner\nResearchGate\nGoogle Scholar\nGithub\n\nNon-academic stuff\nOutside of work I’m an avid reader (golden age sci-fi, classic literature, philosophy, comic books, etc.) and toy fan (action figures and Legos), and I enjoy a wide variety of music and movies (particularly from the 80s).\n\nDiscogs\nLetterboxd"
+    "text": "The Maitner Lab is led by Dr. Brian Maitner in the Department of Integrative Biology at the University of South Florida – St. Petersburg. The focus of the lab is (primarily) on topics related to biodiversity, including quantifying and mapping biodiversity, understanding the drivers of biodiversity patterns and how biodiversity may be impacted by global changes, and working on making these findings relevant for decision makers. Work in the lab is open to any group of organisms, but tends to focus on plants (as they account for most of the biomass on Earth and their traits are primary drivers of terrestrial ecosystem functioning). We practice Open Science and take a highly collaborative and cooperative approach to research."
   },
   {
-    "objectID": "people.html#michiel-mich-pillet",
-    "href": "people.html#michiel-mich-pillet",
-    "title": "Lab Members",
-    "section": "Michiel (Mich) Pillet",
-    "text": "Michiel (Mich) Pillet\n\n\n\n\n\nAcademic stuff\nI’m a Postdoctoral Research Scholar in the Department of Integrative Biology at the University of South Florida and an Associate Researcher in the Department of Ecology and Evolutionary Biology at the University of Arizona. I consider myself a conservation ecologist specializing in climate change impacts on biodiversity, with a focus on cacti and succulents. My research integrates ecological theory, evolutionary approaches, species distribution modeling, and other quantitative methods to inform conservation planning and policy. I collaborate widely with academic partners and conservation stakeholders, and believe strongly in the importance of public engagement and science communication.\n\nEmail: mdpillet@gmail.com\nGoogle Scholar\nWebsite (bit outdated)\nCV\nGitHub\n\nNon-academic stuff\nI’m obsessed with cacti, objectively the best plant family. I also operate a conservation nursery, Prickly Prospects."
+    "objectID": "index.html#research-areas",
+    "href": "index.html#research-areas",
+    "title": "Maitner Lab",
+    "section": "Research Areas",
+    "text": "Research Areas\nWe ask where life on Earth is, why it is there, and what is about to happen to it. Our main research areas are:\n\nEarly warnings under climate extremes: forecasting where species will face extreme heat and novel climates, and quantifying the biodiversity impacts of events like the Amazon and Australian fires.\nMapping the species we know least about: rarity, gaps in our knowledge of plant traits, and species distribution models built for small samples.\nConservation in a changing world: using biodiversity data to inform protected areas and conservation priorities.\nOpen biodiversity data and software: BIEN and tools for cleaning and standardizing biodiversity data (TNRS, GNRS, NSR, RMMS).\nOpen Science: building open tools and studying how open practices like code sharing shape science.\nFunctional traits, from plots to the planet: trait distributions, field work on four continents, and the Plant Functional Traits Courses.\nBiological invasions and global patterns of diversity: why some introduced species succeed, and what drives large-scale diversity patterns.\n\nSee Research for details and key papers, Publications for a full list of our papers, preprints, and datasets, or Software for our R packages."
   },
   {
-    "objectID": "people.html#mac-grosscup",
-    "href": "people.html#mac-grosscup",
-    "title": "Lab Members",
-    "section": "Mac Grosscup",
-    "text": "Mac Grosscup\n\n\n\n\n\nAcademic stuff\nI am a Master’s Student in the Conservation Biology program at the University of South Florida – St. Petersburg. Plant ecology is one of my primary scientific interests, specifically in the Neotropics. I am curious about how plants broadly respond to global change, as well as how rare or underrepresented taxa reappear after disturbance events. I am particularly interested in examining these phenomena through the lens of trait evolution.\n\nEmail: jgrosscup@usf.edu\n\nOutside of the Lab\nI have an extensive collection of tropical epiphytes from families like Araceae, Orchidaceae, and Apocynaceae. I also love cooking recipes from many different global cuisines!"
+    "objectID": "index.html#latest-news",
+    "href": "index.html#latest-news",
+    "title": "Maitner Lab",
+    "section": "Latest news",
+    "text": "Latest news\n\n\n\n\n\n\nDate\n\n\n\nTitle\n\n\n\n\n\n\n\n\nNov 11, 2026\n\n\nCacti and severe drought, in Nature\n\n\n\n\n\n\nNo matching items\n\nSee all News."
   },
   {
-    "objectID": "people.html#alyssa-diodato",
-    "href": "people.html#alyssa-diodato",
-    "title": "Lab Members",
-    "section": "Alyssa Diodato",
-    "text": "Alyssa Diodato\n\n\n\n\n\nAcademic stuff\nI’m a Master’s Student in Conservation Biology at the University of South Florida- St. Petersburg. I have a strong background in horticulture for the purpose of habitat restoration, and an interest in plant ecology insights that can be applied to practice. I am interested in how climate change or land use patterns may affect suitable habitat ranges as well as looking at specific responses in plants themselves, such as germination time. I hope my work can someday provide practitioners with better insights to create more resilient ecosystems.\n\nEmail: adiodato@usf.edu\n\nOutside of the Lab\nI love playing DND with friends, doing anything creative with my hands, and watching animated shows and movies. The temperate forests of the Northeast United States and the landscapes of Ireland both have a special place in my heart."
-  },
-  {
-    "objectID": "news.html",
-    "href": "news.html",
-    "title": "News",
-    "section": "",
-    "text": "Cacti and severe drought, in Nature\n\n\n\npublication\n\nmedia coverage\n\n\n\n\nPostdoc Mich Pillet’s new study in Nature finds that accounting for severe drought sharply increases projected losses for cacti, with coverage from Nature, Wired, Grist, Inside Climate News, and outlets around the world.\n\n\n\n\n\n\nNovember 11, 2026\n\n\n\n\n\nNo matching items"
+    "objectID": "index.html#join-the-lab",
+    "href": "index.html#join-the-lab",
+    "title": "Maitner Lab",
+    "section": "Join the lab!",
+    "text": "Join the lab!\nWe’re currently looking for graduate students to join the lab. Students should be strongly self-motivated and full of ideas they’re interested in! In particular, we’re looking for students that have an interest in either (or both) of the following approaches: 1) using data wrangling and coding to address large-scale questions, or 2) using field-based methods to address ecological or global-change questions. See the Prospective Students page for details on how to apply, or email Brian if you’re interested."
   },
   {
     "objectID": "publications.html",
@@ -208,89 +292,5 @@
     "title": "Publications",
     "section": "Datasets",
     "text": "Datasets\n\nWilson AM, Slingsby JA, Turner R, Euston-Brown D, Nicolson G, Molteno S, …, Maitner B, et al. (2026). BioSCape Vegetation Plots, Cape Floristic Region, South Africa, 2023. ORNL Distributed Active Archive Center. doi:10.3334/ornldaac/2536\nSerra-Diaz JM, Andrews LC, Pillet MD, Wilson AM, Schwarz Meyer A, Trisos CH, …, Maitner B, et al. (2026). Dataset from A prediction of the global vertebrate biodiversity exposure to extreme heat under the expected 2026–27 El Niño. Zenodo. doi:10.5281/zenodo.24098639\nMaitner B, Richards R, Carlson B, Drake J, Merow C (2025). Data from: Flexible methods for species distribution modeling with small samples. Dryad. doi:10.5061/dryad.0vt4b8hc2\nVandvik V, Halbritter A, Geange SR, Enquist BJ, Michaletz S, Labella JMC, …, Maitner B, et al. (2025). PFTC6 - PFTCourses plant functional traits, carbon fluxes, temperatures, and spectral data from climate and global change experiments along climate gradients in Western Norway. OSF. doi:10.17605/osf.io/fcbw4\nHalbritter A, Vandvik V, Maitner B, Enquist BJ, Michaletz S, Dawson HR, et al. (2025). PFTC7 - PFTCourses plant functional traits, carbon fluxes, temperatures, and spectral data from an elevation gradient and a ITEX warming experiment in the Drakensberg Mountains in South Africa. OSF. doi:10.17605/osf.io/hk2cy\nVigdis Vandvik, Aud Halbritter, Yan Yang, hai he, li zhang, alex brummer, …, Brian Maitner, et al. (2018). PFTC1 - PFTCourses Elevational Gradient and TransPlant Experiment, Gongga Mountain, China. OSF. doi:10.17605/osf.io/f3knq"
-  },
-  {
-    "objectID": "news/2026-11-11-cacti-drought-nature.html",
-    "href": "news/2026-11-11-cacti-drought-nature.html",
-    "title": "Cacti and severe drought, in Nature",
-    "section": "",
-    "text": "A new study led by lab postdoc Mich Pillet, with Brian Maitner and colleagues, is now out in Nature: Severe drought and warming increase the extinction risk of cacti.\n\n\n\nKey tree cactus (Pilosocereus robinii) in the Florida Keys, Florida. Photo © Michiel Pillet.\n\n\nMost forecasts of how species will fare under climate change rely on long-term climate averages and leave out extreme events. Cacti are often seen as drought tolerant, but at least 30% of species are already at risk of extinction. The team combined new global data on future severe droughts with nearly 650,000 cactus occurrence records to model 993 cactus species. Models that included severe drought were better supported in 91% of cases, and they changed the picture considerably:\n\nThe share of species projected to lose suitable climatic area rose from 58–61% to 69–72%.\nThe share projected to lose more than four-fifths of their suitable area rose from 1–15% to 25–35%.\nIf species cannot disperse to new areas, 84–85% are projected to lose suitable area.\n\nThe results show that leaving out climate extremes can understate how vulnerable biodiversity is to climate change.\n\n\n\nProjected relative change in cactus species richness across the Americas; values below 1 (brown) mean fewer species. Map from Pillet et al. (2026), Nature.\n\n\nCoverage\nFrom Nature\n\nNature Research Briefing: Cacti are severely threatened by drought in a warming world\nNature Podcast: Too dry for cacti\n\nPress releases\n\nUSF St. Petersburg: New research finds that even cacti are severely threatened in a warmer, drier world\nIUCN: Severe drought worsens climate change forecasts for cacti\nFlorida Museum of Natural History: Cacti can take the heat, but increasingly intense droughts may leave them out to dry\nEurekAlert\n\nIn the news\n\nWired\nInside Climate News\nGrist\nPhys.org\nAZFamily, KVOA, and KJZZ (Arizona)\nThePrint and Down To Earth (India)\nDong-A Science (South Korea)\nDer Tagesspiegel, Die Welt, and Deutschlandfunk Nova (German)\nEl Espectador, National Geographic España, and Diario Siglo XXI (Spanish)\nQuotidiano Nazionale and Fanpage.it (Italian)\nLiFO (Greek)\nAnadolu Agency (Turkish)"
-  },
-  {
-    "objectID": "software.html",
-    "href": "software.html",
-    "title": "Software",
-    "section": "",
-    "text": "We develop and maintain R packages for working with biodiversity data: 13 are on CRAN, with more than 631,000 downloads from the RStudio CRAN mirror as of November 2026. CRAN packages install with install.packages(). More code from the lab is on the Maitner Lab GitHub."
-  },
-  {
-    "objectID": "software.html#biodiversity-data-access",
-    "href": "software.html#biodiversity-data-access",
-    "title": "Software",
-    "section": "Biodiversity data access",
-    "text": "Biodiversity data access\n\nBIEN: tools for accessing the Botanical Information and Ecology Network database: plant occurrences, traits, plots, and range maps. CRAN · GitHub · paper\nOpenRange: access open species range maps. CRAN · GitHub\nBIENapi: API access to the BIEN database (in development). GitHub\noccCite (co-developed): querying biodiversity occurrence data with reproducible citation of sources. CRAN · paper"
-  },
-  {
-    "objectID": "software.html#biodiversity-data-cleaning",
-    "href": "software.html#biodiversity-data-cleaning",
-    "title": "Software",
-    "section": "Biodiversity data cleaning",
-    "text": "Biodiversity data cleaning\nR interfaces to the BIEN data-cleaning services:\n\nTNRS: Taxonomic Name Resolution Service, which corrects and standardizes plant names. CRAN · GitHub\nGNRS: Geographic Name Resolution Service, which standardizes country, state, and county names. CRAN · GitHub · paper\nNSR: Native Status Resolver, which flags whether a species is native or introduced in a region. CRAN · GitHub\nGVS: Geocoordinate Validation Service, which checks occurrence coordinates for common errors. CRAN · GitHub"
-  },
-  {
-    "objectID": "software.html#analysis",
-    "href": "software.html#analysis",
-    "title": "Software",
-    "section": "Analysis",
-    "text": "Analysis\n\nS4DM: species distribution modeling with small sample sizes. CRAN · GitHub · paper\ntraitstrap (co-developed): bootstrapping trait distributions from community data. CRAN · GitHub · paper\noccTest (co-developed): characterizing and filtering species occurrence data. GitHub\nwallace (contributor): a modular platform for reproducible modeling of species niches and distributions. CRAN · paper"
-  },
-  {
-    "objectID": "software.html#open-science",
-    "href": "software.html#open-science",
-    "title": "Software",
-    "section": "Open Science",
-    "text": "Open Science\n\nciteR: finds the R packages used in your code so you can cite them (in development). GitHub\nrangeModelMetadata (co-developed): metadata standards for documenting species range models. CRAN · paper"
-  },
-  {
-    "objectID": "software.html#color-palettes",
-    "href": "software.html#color-palettes",
-    "title": "Software",
-    "section": "Color palettes",
-    "text": "Color palettes\nColor palettes for scientific figures, with ggplot2 scales and helpers that screen palettes for color-blind-safe, sequential, or diverging use.\n\nglyospalettes: palettes drawn from Glyos toy colorways. CRAN\ntransformerpalettes: palettes drawn from Transformers toys, cartoons, and comics. CRAN · website"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Maitner Lab",
-    "section": "",
-    "text": "The Maitner Lab is led by Dr. Brian Maitner in the Department of Integrative Biology at the University of South Florida – St. Petersburg. The focus of the lab is (primarily) on topics related to biodiversity, including quantifying and mapping biodiversity, understanding the drivers of biodiversity patterns and how biodiversity may be impacted by global changes, and working on making these findings relevant for decision makers. Work in the lab is open to any group of organisms, but tends to focus on plants (as they account for most of the biomass on Earth and their traits are primary drivers of terrestrial ecosystem functioning). We practice Open Science and take a highly collaborative and cooperative approach to research."
-  },
-  {
-    "objectID": "index.html#overview",
-    "href": "index.html#overview",
-    "title": "Maitner Lab",
-    "section": "",
-    "text": "The Maitner Lab is led by Dr. Brian Maitner in the Department of Integrative Biology at the University of South Florida – St. Petersburg. The focus of the lab is (primarily) on topics related to biodiversity, including quantifying and mapping biodiversity, understanding the drivers of biodiversity patterns and how biodiversity may be impacted by global changes, and working on making these findings relevant for decision makers. Work in the lab is open to any group of organisms, but tends to focus on plants (as they account for most of the biomass on Earth and their traits are primary drivers of terrestrial ecosystem functioning). We practice Open Science and take a highly collaborative and cooperative approach to research."
-  },
-  {
-    "objectID": "index.html#research-areas",
-    "href": "index.html#research-areas",
-    "title": "Maitner Lab",
-    "section": "Research Areas",
-    "text": "Research Areas\nWe ask where life on Earth is, why it is there, and what is about to happen to it. Our main research areas are:\n\nEarly warnings under climate extremes: forecasting where species will face extreme heat and novel climates, and quantifying the biodiversity impacts of events like the Amazon and Australian fires.\nMapping the species we know least about: rarity, gaps in our knowledge of plant traits, and species distribution models built for small samples.\nConservation in a changing world: using biodiversity data to inform protected areas and conservation priorities.\nOpen biodiversity data and software: BIEN and tools for cleaning and standardizing biodiversity data (TNRS, GNRS, NSR, RMMS).\nOpen Science: building open tools and studying how open practices like code sharing shape science.\nFunctional traits, from plots to the planet: trait distributions, field work on four continents, and the Plant Functional Traits Courses.\nBiological invasions and global patterns of diversity: why some introduced species succeed, and what drives large-scale diversity patterns.\n\nSee Research for details and key papers, Publications for a full list of our papers, preprints, and datasets, or Software for our R packages."
-  },
-  {
-    "objectID": "index.html#latest-news",
-    "href": "index.html#latest-news",
-    "title": "Maitner Lab",
-    "section": "Latest news",
-    "text": "Latest news\n\n\n\n\n\n\nDate\n\n\n\nTitle\n\n\n\n\n\n\n\n\nNov 11, 2026\n\n\nCacti and severe drought, in Nature\n\n\n\n\n\n\nNo matching items\n\nSee all News."
-  },
-  {
-    "objectID": "index.html#join-the-lab",
-    "href": "index.html#join-the-lab",
-    "title": "Maitner Lab",
-    "section": "Join the lab!",
-    "text": "Join the lab!\nWe’re currently looking for graduate students to join the lab. Students should be strongly self-motivated and full of ideas they’re interested in! In particular, we’re looking for students that have an interest in either (or both) of the following approaches: 1) using data wrangling and coding to address large-scale questions, or 2) using field-based methods to address ecological or global-change questions. See the Prospective Students page for details on how to apply, or email Brian if you’re interested."
   }
 ]

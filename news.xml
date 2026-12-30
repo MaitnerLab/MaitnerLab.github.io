@@ -16,7 +16,7 @@
 <height>81</height>
 <width>144</width>
 </image>
-<generator>quarto-1.11.9</generator>
+<generator>quarto-1.11.10</generator>
 <lastBuildDate>Wed, 11 Nov 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Cacti and severe drought, in Nature</title>
@@ -27,6 +27,28 @@
 
 
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Severe drought raises the extinction risk of cacti: new study in Nature",
+  "description": "Postdoc Mich Pillet's new study in Nature finds that accounting for severe drought sharply increases projected losses for cacti.",
+  "datePublished": "2026-11-11",
+  "image": [
+    "https://maitnerlab.github.io/news/images/key-tree-cactus-pillet.jpg",
+    "https://maitnerlab.github.io/news/images/cactus-richness-change-map.jpg"
+  ],
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2026-11-11-cacti-drought-nature.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "Severe drought and warming increase the extinction risk of cacti",
+    "sameAs": "https://doi.org/10.1038/s41586-026-11265-1",
+    "isPartOf": {"@type": "Periodical", "name": "Nature"}
+  }
+}
+</script>
 <p>A new study led by lab postdoc <a href="../people.html#michiel-mich-pillet">Mich Pillet</a>, with Brian Maitner and colleagues, is now out in <em>Nature</em>: <a href="https://doi.org/10.1038/s41586-026-11265-1">Severe drought and warming increase the extinction risk of cacti</a>.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">

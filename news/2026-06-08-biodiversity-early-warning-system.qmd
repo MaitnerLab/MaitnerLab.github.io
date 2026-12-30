@@ -1,0 +1,71 @@
+---
+title: "An early warning system for biodiversity under extreme heat"
+date: 2026-06-08
+description: "A new study in Nature Climate Change uses seasonal weather forecasts to predict, months in advance, which of more than 30,000 vertebrate species will be exposed to extreme heat."
+categories: [publication]
+pagetitle: "A global early warning system for biodiversity and extreme heat: new study in Nature Climate Change"
+---
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "A global early warning system for biodiversity and extreme heat",
+  "description": "A new study in Nature Climate Change uses seasonal weather forecasts to predict, months in advance, which vertebrate species will be exposed to extreme heat.",
+  "datePublished": "2026-06-08",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2026-06-08-biodiversity-early-warning-system.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "A global early warning system for predicting exposure of biodiversity to extreme heat",
+    "sameAs": "https://doi.org/10.1038/s41558-026-02642-9",
+    "isPartOf": {"@type": "Periodical", "name": "Nature Climate Change"}
+  }
+}
+</script>
+```
+
+A new paper with Brian Maitner as a coauthor is out in *Nature Climate Change*: [A global early warning system for predicting exposure of biodiversity to extreme heat](https://doi.org/10.1038/s41558-026-02642-9), led by Josep Serra-Diaz of the Botanical Institute of Barcelona.
+
+Most predictions of how climate change will affect biodiversity look several decades ahead. That is useful for long-term policy, but it gives little guidance to people who need to decide what to monitor or protect this year. Early warning systems already exist for climate threats to people and infrastructure. Until now there was no equivalent for global biodiversity.
+
+## How it works
+
+The system combines two ingredients:
+
+- **Seasonal weather forecasts** from NASA's GEOS-S2S prediction system, which are updated monthly and reach up to nine months ahead.
+- **Each species' thermal history**: the range of monthly temperatures it has experienced across its geographic range in recent decades.
+
+A species is counted as exposed at a location when the forecast temperature there goes beyond the limits of that history. The system tracks two kinds of exposure. Annual exposure means temperatures beyond any monthly record where the species occurs, the kind of extreme that might cause die-offs. Monthly exposure means temperatures that are extreme for that time of year, which may signal subtler effects on sensitive life stages.
+
+## What the 2024 forecast showed
+
+The team tested the system on a forecast issued in May 2024, covering a period that turned out to be among the hottest on record. It predicted that:
+
+- More than 3,500 of the 30,585 vertebrate species assessed would be substantially exposed to extreme temperatures, 1–2 months in advance on average.
+- More than 1,250 of those were species of conservation concern.
+- Mexico, Sub-Saharan Africa, and the Himalayas would face the highest threats.
+- Amphibians and reptiles would be exposed across a much larger share of their ranges than birds, reflecting their smaller ranges and the narrow temperature ranges of tropical species.
+- Many regions would have had three to five months of warning before exposure peaked.
+
+Early evidence suggests that exposure in these regions likely harmed some species' populations. For example, die-offs of howler monkeys from heat were documented in southern Mexico in areas and months the forecast had flagged. More work is needed to formally link forecast exposure to ecological impacts.
+
+## Why it matters
+
+Actions such as providing water during heat and drought, moving individuals to safer conditions, and supplemental feeding have all reduced the impacts of extreme weather on wildlife, but they take time to organize. Months of advance notice give managers a chance to monitor sensitive species and regions and to act before or during an extreme event. The system also ranks regions by predicted risk, to help direct limited resources.
+
+The system is now being used for real forecasts: see our post on the [predicted effects of the 2026–27 El Niño](2026-11-24-el-nino-biodiversity-heat-forecast.qmd). It builds on our earlier study showing that in 2024, the hottest year on record, [one in six vertebrate species was exposed to unprecedented heat](2025-08-25-hottest-year-biodiversity-risks.qmd). See [Research](../research.qmd#early-warnings-for-biodiversity-under-climate-extremes) for more on the lab's work on climate extremes.
+
+## Coverage
+
+*Press releases*
+
+- [UConn Today: New Global Early Warning System Forecasts Biodiversity Exposure to Extreme Heat](https://today.uconn.edu/2026/07/new-global-early-warning-system-forecasts-biodiversity-exposure-to-extreme-heat/)
+- [University at Buffalo, via EurekAlert: New global early warning system forecasts biodiversity exposure to extreme heat months ahead](https://www.eurekalert.org/news-releases/1131454)
+
+*In the news*
+
+- [Inside Climate News: Heat Is Killing Wildlife Across the Animal Kingdom. A New Forecasting Tool May Help.](https://insideclimatenews.org/news/09062026/todays-climate-heat-wildlife-forecast/)
+- [Bizcommunity: UCT develops world's first early biodiversity heat warning system](https://www.bizcommunity.com/article/uct-develops-worlds-first-early-biodiversity-heat-warning-system-842873a) (South Africa)

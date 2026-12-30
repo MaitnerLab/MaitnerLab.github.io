@@ -1,0 +1,67 @@
+---
+title: "BIEN: open tools and data for the world's plants"
+date: 2026-03-24
+description: "A new paper in Methods in Ecology and Evolution describes the Botanical Information and Ecology Network (BIEN): open-source tools and a global database of more than 284 million plant observation records."
+categories: [publication, software]
+pagetitle: "BIEN, the Botanical Information and Ecology Network: open plant occurrence, trait and range data"
+---
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "BIEN: open tools and data for the world's plants",
+  "description": "A new paper in Methods in Ecology and Evolution describes the Botanical Information and Ecology Network (BIEN): open-source tools and a global database of plant occurrences, traits and ranges.",
+  "datePublished": "2026-03-24",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2026-03-24-bien-biodiversity-informatics.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "BIEN: A biodiversity informatics ecosystem advancing open and reproducible workflows for plant observation, plot and trait data",
+    "sameAs": "https://doi.org/10.1111/2041-210x.70274",
+    "isPartOf": {"@type": "Periodical", "name": "Methods in Ecology and Evolution"}
+  }
+}
+</script>
+```
+
+The paper describing the [Botanical Information and Ecology Network (BIEN)](https://bien.nceas.ucsb.edu/bien/) is out in *Methods in Ecology and Evolution*: [BIEN: A biodiversity informatics ecosystem advancing open and reproducible workflows for plant observation, plot and trait data](https://doi.org/10.1111/2041-210x.70274). It was led by Brian Enquist and Brad Boyle, with Brian Maitner, lab postdoc [Mich Pillet](../people.qmd#michiel-mich-pillet), and many colleagues.
+
+Biodiversity data are growing fast, but they are scattered across sources, use inconsistent taxonomic and geographic names, and contain many errors. That makes them hard to combine and easy to draw biased conclusions from. BIEN began as a series of working groups in 2009 and has grown into an effort involving more than 50 scientists and data specialists. It tackles the problem in two ways.
+
+## Open-source tools for cleaning biodiversity data
+
+Every record that enters BIEN passes through four services, which can also be used on their own with any dataset:
+
+- **Taxonomic Name Resolution Service (TNRS)**: corrects misspellings and updates outdated plant names to currently accepted ones.
+- **Geographic Name Resolution Service (GNRS)**: standardizes the names of countries, states, and counties.
+- **Geocoordinate Validation Service (GVS)**: flags coordinate errors, including points that are really the centroid of a country or state.
+- **Native Species Resolver (NSR)**: flags whether a species is native or introduced where it was recorded.
+
+Each is available as a web application, an API, and an R package, so they can be used with or without coding.
+
+## Why cleaning matters
+
+The paper reports how much these steps change the data:
+
+- A third (33%) of incoming records had non-standard plant names because of synonyms or misspellings. TNRS resolved about 85% of them.
+- Before standardization, fewer than 16% of records matched geographic naming standards exactly. Afterward, nearly 95% did.
+- Overall, 44% of occurrence records lacked a proper taxonomic name or accurate coordinates, 36% were non-native or of unknown native status, and 1.3% were cultivated plants.
+
+Records are flagged, not deleted, so users can filter the data to suit their own question.
+
+## An integrated global database of plants
+
+BIEN version 4.2 brings together:
+
+- **284,466,171 observation records**, up from 81 million in the first public release in 2017. They come from herbarium specimens, ecological plots and surveys, and citizen science such as iNaturalist, with data from more than 1,000 contributors and 804 herbaria.
+- **More than 25 million trait records** covering 54 plant traits, such as plant height, seed mass, and wood density. This is the most extensive standardized compilation for land plants so far.
+- **Geographic ranges for more than 250,000 species.**
+
+The paper presents the workflow, the database, and several use cases, including new estimates of total plant species richness and global maps of plant biodiversity.
+
+## Using BIEN
+
+All of this is available from R. The lab maintains the `BIEN` package and R interfaces to TNRS, GNRS, GVS, and NSR; see [Software](../software.qmd) for links, and [Research](../research.qmd#open-biodiversity-data-and-software) for how we use these data. The paper is open access.

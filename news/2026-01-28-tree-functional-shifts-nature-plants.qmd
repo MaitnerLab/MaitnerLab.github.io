@@ -1,0 +1,54 @@
+---
+title: "The world's forests are shifting toward fast-growing trees"
+date: 2026-01-28
+description: "A study of 31,001 tree species in Nature Plants finds that native extinctions and alien naturalizations are pushing tree communities toward fast-growing, resource-demanding species."
+categories: [publication]
+pagetitle: "Extinctions and naturalizations are shifting the world's trees toward fast-growing species: study in Nature Plants"
+---
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "The world's forests are shifting toward fast-growing trees",
+  "description": "A study of 31,001 tree species in Nature Plants finds that native extinctions and alien naturalizations are pushing tree communities toward fast-growing, resource-demanding species.",
+  "datePublished": "2026-01-28",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2026-01-28-tree-functional-shifts-nature-plants.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "Global functional shifts in trees driven by alien naturalization and native extinction",
+    "sameAs": "https://doi.org/10.1038/s41477-025-02207-2",
+    "isPartOf": {"@type": "Periodical", "name": "Nature Plants"}
+  }
+}
+</script>
+```
+
+A new paper with Brian Maitner as a coauthor is out in *Nature Plants*: [Global functional shifts in trees driven by alien naturalization and native extinction](https://doi.org/10.1038/s41477-025-02207-2), led by Wen-Yong Guo, with Jens-Christian Svenning of Aarhus University as senior author.
+
+Human activities are driving two changes in the world's trees at once: native species are going extinct, and introduced species are becoming naturalized in new places. The study analyzed the functional traits and environmental niches of 31,001 tree species worldwide, comparing naturalized, threatened, and non-threatened species, and projected how tree communities will change as both processes intensify.
+
+The main findings:
+
+- **Faster-growing forests.** Future tree-rich ecosystems are projected to be increasingly dominated by fast-growing species that use resources heavily, while slow-growing, conservative species face greater extinction risk. The fast growers tend to have light leaves and low-density wood; the slow growers at risk tend to be long-lived trees with thick leaves and dense wood.
+- **Naturalized species are generalists.** They occupy broader functional and environmental spaces and thrive in colder and more variable climates.
+- **Threatened species are specialists.** They are more specialized to warm, stable, and nutrient-rich environments.
+- **Gains and losses are not symmetric.** Naturalizations expand local functional diversity, but their fast-growth strategies could reduce long-term ecosystem stability. Extinctions shrink functional and environmental trait space, especially in climatically variable regions.
+
+A global shift toward faster-growing tree communities is likely to affect carbon storage and biodiversity. The authors stress the need to safeguard slow-growing species and to limit the dominance of fast-growing ones.
+
+## Coverage
+
+*Press releases*
+
+- [Aarhus University: Fast-growing trees are taking over the forests of the future and putting biodiversity and climate resilience under pressure](https://bio.au.dk/en/about-biology/news-and-events/show/artikel/hurtigvoksende-traeer-tager-over-i-fremtidens-skove-og-saetter-biodiversiteten-under-pres) (also on [EurekAlert](https://www.eurekalert.org/news-releases/1114183))
+- [CREAF: Fast-growing trees are taking over the forests of the future, jeopardizing biodiversity and climate resilience](https://www.creaf.cat/en/articles/fast-growing-trees-are-taking-over-forests-future-jeopardizing-biodiversity-and-climate-resilience)
+
+*In the news*
+
+- [ScienceDaily: Forests are changing fast and scientists are deeply concerned](https://sciencedaily.com/releases/2026/02/260208233836.htm)
+
+See [Research](../research.qmd#functional-traits-from-plots-to-the-planet) for more of the lab's work on plant functional traits and [biological invasions](../research.qmd#biological-invasions).

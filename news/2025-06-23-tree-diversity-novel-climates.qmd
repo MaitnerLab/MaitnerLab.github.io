@@ -1,0 +1,57 @@
+---
+title: "Most of the world's tree species face climates new to them"
+date: 2025-06-23
+description: "A study of 32,089 tree species in PNAS finds that by 2100 most will be exposed to climate zones they do not currently occupy in part of their range, even under moderate warming."
+categories: [publication, media coverage]
+pagetitle: "Most tree species will be exposed to unprecedented climates by 2100: study of 32,089 species in PNAS"
+---
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Most of the world's tree species face climates new to them",
+  "description": "A study of 32,089 tree species in PNAS finds that by 2100 most will be exposed to climate zones they do not currently occupy in part of their range.",
+  "datePublished": "2025-06-23",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2025-06-23-tree-diversity-novel-climates.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "High tree diversity exposed to unprecedented macroclimatic conditions even under minimal anthropogenic climate change",
+    "sameAs": "https://doi.org/10.1073/pnas.2420059122",
+    "isPartOf": {"@type": "Periodical", "name": "Proceedings of the National Academy of Sciences"}
+  }
+}
+</script>
+```
+
+A paper with Brian Maitner as a coauthor is out in *PNAS*: [High tree diversity exposed to unprecedented macroclimatic conditions even under minimal anthropogenic climate change](https://doi.org/10.1073/pnas.2420059122), led by Coline Boonman.
+
+As the climate changes, the broad climate zone of a place can shift, for example from temperate to arid. When that happens across part of a tree species' range, the species finds itself in a type of climate it does not currently occupy anywhere. Shifts like this may trigger changes in whole biomes and disrupt ecosystems.
+
+The study mapped the ranges of 32,089 tree species worldwide and asked how much of each range is projected to shift, by 2100, into a climate zone the species does not occupy today.
+
+## What the study found
+
+Under a high-emissions scenario (about 4 °C of warming):
+
+- On average, 69% of species are predicted to experience such a shift in at least 10% of their range.
+- 14% of species face exposure across more than half of their range.
+- Most species therefore keep substantial climate refugia: parts of their current range where the climate zone does not change.
+- Even so, large regions are predicted to see severe exposure of their local tree diversity, including much of Eurasia, the northwestern United States and Canada, northern Chile, and the Amazon Delta.
+
+Under a moderate scenario (about 2 °C of warming), high exposure of tree diversity is mostly restricted to the taiga of the Northern Hemisphere.
+
+## Why these are conservative estimates
+
+The analysis looks only at broad climate zones. It does not include other pressures such as land-use change, or interactions among species, so the real risks are likely higher.
+
+Knowing which species and regions are most exposed helps target conservation: monitoring whether species are holding steady, protecting climate refugia, and, where appropriate, helping species move to suitable areas.
+
+See [Research](../research.qmd#early-warnings-for-biodiversity-under-climate-extremes) for more of the lab's work on climate change and biodiversity, and our post on how [extinctions and introductions are shifting the world's trees toward fast-growing species](2026-01-28-tree-functional-shifts-nature-plants.qmd).
+
+## Coverage
+
+- [USF College of Arts and Sciences: What the trees are telling us: USF professor uses data to identify threats to tree diversity](https://www.usf.edu/arts-sciences/news/2025/what-the-trees-are-telling-us-usf-professor-uses-data-to-identify-threats-to-tree-diversity.aspx)

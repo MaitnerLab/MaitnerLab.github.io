@@ -1,0 +1,46 @@
+---
+title: "Species distribution models for rare and poorly sampled species"
+date: 2026-01-21
+description: "A new paper in Ecography, led by Brian Maitner, tests species distribution modeling methods built for small sample sizes and compares them with MaxEnt. The methods are available in the S4DM R package."
+categories: [publication, software]
+pagetitle: "Species distribution modeling with small sample sizes: alternatives to MaxEnt for rare species"
+---
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Species distribution models for rare and poorly sampled species",
+  "description": "A new paper in Ecography tests species distribution modeling methods built for small sample sizes and compares them with MaxEnt.",
+  "datePublished": "2026-01-21",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2026-01-21-species-distribution-models-small-samples.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "Flexible methods for species distribution modeling with small samples",
+    "sameAs": "https://doi.org/10.1002/ecog.08112",
+    "isPartOf": {"@type": "Periodical", "name": "Ecography"}
+  }
+}
+</script>
+```
+
+A new paper led by [Brian Maitner](../people.qmd#brian-maitner) is out in *Ecography*: [Flexible methods for species distribution modeling with small samples](https://doi.org/10.1002/ecog.08112), with Robert Richards, Ben Carlson, John Drake, and Cory Merow.
+
+Species distribution models (SDMs) predict where species live or could live, and they are widely used in ecological research and conservation decisions. But current methods often perform poorly for rare or poorly sampled species. Those are most of the species on Earth, and most of the ones of greatest conservation concern. Plants show the scale of the problem: of roughly 293,000 plant species with usable occurrence records in the [BIEN database](2026-03-24-bien-biodiversity-informatics.qmd), only about 112,000 (38%) have more than 10 unique records.
+
+We evaluated three modeling approaches designed for data-deficient situations: plug-and-play modeling, density-ratio modeling, and environmental-range modeling. We compared the algorithms within them against the widely used maximum entropy (MaxEnt) model, and tested the results against independent presence–absence data for 226 species, 34 of which had 20 or fewer occurrence records.
+
+What we found:
+
+- **No algorithm was best in all situations.** MaxEnt performed best on average, but one or more of the other algorithms outperformed it in 72% of cases.
+- **For data-poor species, many methods do about as well as MaxEnt.** For species with 20 or fewer occurrences, 24 of the algorithms had AUC distributions not significantly different from MaxEnt's, and range-bagging, a simple method that estimates the limits of a species' niche, had the highest median AUC.
+- **The algorithms trade off sensitivity and specificity differently.** When thresholded to predict presence or absence, their outputs spanned a wide sensitivity–specificity gradient.
+- **Performance on training data is an uneven guide.** Specificity and prediction accuracy on training data were strongly correlated with performance on independent data, but AUC and sensitivity were only weakly correlated. For just 22% of species, the same model performed best on both.
+- **Ensembles help.** Combining algorithms that span the sensitivity–specificity gradient can represent model disagreement for poorly sampled species and improve predictions.
+
+In practice, this means there is no single best method for rare species, and picking a winner by cross-validation is unreliable when records are few. Using several complementary methods together is the safer course.
+
+The methods are implemented in the `S4DM` R package, available from [CRAN](https://cran.r-project.org/package=S4DM) and [GitHub](https://github.com/bmaitner/S4DM). See [Software](../software.qmd) for our other packages, and [Research](../research.qmd#mapping-the-species-we-know-least-about) for more of our work on rare species. The paper is open access.

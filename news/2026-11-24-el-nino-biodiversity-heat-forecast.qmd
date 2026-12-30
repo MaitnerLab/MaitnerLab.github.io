@@ -1,0 +1,55 @@
+---
+title: "Forecast: the 2026–27 El Niño and record heat for wildlife"
+date: 2026-11-24
+description: "A new forecast in Ecography predicts that 4,159 vertebrate species will face unprecedented heat during the 2026–27 El Niño, mostly in the Southern Hemisphere, peaking in January and February 2027."
+categories: [publication, media coverage]
+pagetitle: "2026–27 El Niño forecast: more than 4,000 vertebrate species predicted to face record heat"
+---
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "2026–27 El Niño forecast: more than 4,000 vertebrate species predicted to face record heat",
+  "description": "A new forecast in Ecography predicts that 4,159 vertebrate species will face unprecedented heat during the 2026–27 El Niño, mostly in the Southern Hemisphere.",
+  "datePublished": "2026-11-24",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2026-11-24-el-nino-biodiversity-heat-forecast.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "A prediction of the global vertebrate biodiversity exposure to extreme heat under the expected 2026–27 El Niño",
+    "sameAs": "https://doi.org/10.1002/ecog.09092",
+    "isPartOf": {"@type": "Periodical", "name": "Ecography"}
+  }
+}
+</script>
+```
+
+A new paper with lab postdoc [Mich Pillet](../people.qmd#michiel-mich-pillet) and [Brian Maitner](../people.qmd#brian-maitner) as coauthors is out in *Ecography*: [A prediction of the global vertebrate biodiversity exposure to extreme heat under the expected 2026–27 El Niño](https://doi.org/10.1002/ecog.09092), led by Josep Serra-Diaz.
+
+Seasonal forecasts point to a strong El Niño developing through late 2026 and into 2027, potentially among the largest since records began in 1950. On top of ongoing warming, that threatens many species with temperatures outside anything recorded where they live. This paper is the first forecast made with the [biodiversity early warning system](2026-06-08-biodiversity-early-warning-system.qmd) we described in *Nature Climate Change* earlier this year.
+
+## The forecast
+
+The team combined NASA's GEOS-S2S seasonal forecasts for May 2026 through February 2027 with range maps for vertebrate species. Each species' heat threshold was set at the 99th percentile of monthly mean temperatures across its range from 1980 to 2024.
+
+The forecast predicts that:
+
+- **4,159 species (17%)** will face unprecedented temperatures across more than 30% of their range. Of these, 1,870 are species of conservation concern.
+- **The Southern Hemisphere will see the most exposure**, particularly the Amazon, subtropical Africa, Madagascar, and Australia.
+- **Exposure will peak in the southern summer.** January and February 2027 account for about 70% of the exposed species.
+- **Amphibians and reptiles are most affected.** 24% of amphibians and 15% of reptiles are predicted to be exposed, compared with 8% of mammals and 6% of birds.
+
+## Each event is different
+
+Most of the species predicted to be exposed this time are not the ones predicted to be exposed during the last El Niño. Conservation responses that are calibrated only to past events may therefore be poorly targeted. That is the case for forecasting continuously: each forecast can direct monitoring and mitigation to the species and places at risk in the coming months.
+
+Because the forecast works with monthly temperatures, its predictions are best read as a signal of sustained heat that may reduce survival and reproduction, not as a prediction of specific die-offs. Whether exposed species are in fact harmed is something that monitoring over the coming months can test.
+
+For background, see our post on the [early warning system](2026-06-08-biodiversity-early-warning-system.qmd), our study of [biodiversity in 2024, the hottest year on record](2025-08-25-hottest-year-biodiversity-risks.qmd), and [Research](../research.qmd#early-warnings-for-biodiversity-under-climate-extremes).
+
+## Coverage
+
+- [University at Buffalo, via EurekAlert: More than 4,000 species could face record-breaking heat during upcoming El Niño](https://www.eurekalert.org/news-releases/1154036)

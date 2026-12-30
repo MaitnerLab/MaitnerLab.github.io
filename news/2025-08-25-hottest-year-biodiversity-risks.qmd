@@ -1,0 +1,55 @@
+---
+title: "The hottest year on record and global biodiversity"
+date: 2025-08-25
+description: "A study in PNAS finds that in 2024, the hottest year on record, one in six vertebrate species was exposed to unprecedented heat across more than a quarter of its range."
+categories: [publication]
+pagetitle: "2024, the hottest year on record, exposed one in six vertebrate species to unprecedented heat: study in PNAS"
+---
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "2024, the hottest year on record, exposed one in six vertebrate species to unprecedented heat",
+  "description": "A study in PNAS finds that in 2024 one in six vertebrate species was exposed to unprecedented heat across more than a quarter of its range.",
+  "datePublished": "2025-08-25",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2025-08-25-hottest-year-biodiversity-risks.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "Hottest year in recorded history compounds global biodiversity risks",
+    "sameAs": "https://doi.org/10.1073/pnas.2504945122",
+    "isPartOf": {"@type": "Periodical", "name": "Proceedings of the National Academy of Sciences"}
+  }
+}
+</script>
+```
+
+A paper by Cory Merow, Brian Maitner, and colleagues is out in *PNAS*: [Hottest year in recorded history compounds global biodiversity risks](https://doi.org/10.1073/pnas.2504945122).
+
+2024 was the hottest year on record. Species can decline sharply after a single year of extreme weather, yet most assessments of climate risk to biodiversity look decades ahead. This study is a rapid assessment of the year just past: where, and for which species, did 2024 bring heat beyond anything in their recorded experience?
+
+## How we measured exposure
+
+For each of 33,776 terrestrial vertebrate species, we worked out its thermal history: the warmest annual temperatures recorded anywhere in its range between 1940 and 2023. A species was counted as exposed wherever 2024 was hotter than that. Species exposed across more than a quarter of their range were classed as highly exposed.
+
+## What we found
+
+- **One in six species was highly exposed.** That is 5,368 species (15.9%), 68% more than in 2023, which had itself broken the previous record.
+- **The same species keep getting hit.** 81% of the species highly exposed in 2023 were exposed again in 2024, and exposure in 2023 was by far the best predictor of where exposure occurred in 2024. Repeated exposure may compound the harm.
+- **Amphibians and reptiles were hit hardest.** 30% of amphibians and 21% of reptiles were highly exposed, compared with 11% of mammals and 6% of birds.
+- **Exposure was concentrated in the tropics.** 85% of highly exposed species live only in the tropics, and 91% have small ranges. Nine of the ten ecoregions with the most highly exposed species were in the Neotropics, led by the Southwest Amazon moist forests.
+- **Widespread species were exposed for the first time.** In 2023, no wide-ranging species was exposed across more than 10% of its range. In 2024, 676 were.
+- **The trend is recent.** The seven worst years for exposure have all occurred in the last decade.
+
+## What exposure does and doesn't tell us
+
+Exposure is not the same as harm. These estimates could understate risk for species that are locally adapted or respond to factors other than temperature, and overstate it for species that can retreat to cooler microhabitats. What exposure provides is a transparent, species-specific first step that can be applied worldwide, to show where monitoring is most urgently needed. Even where no immediate declines are seen, the effects of extreme years could surface as losses years later.
+
+The same approach now runs ahead of time: see our posts on the [early warning system for biodiversity](2026-06-08-biodiversity-early-warning-system.qmd) that forecasts exposure months in advance, and on [what it predicts for the 2026–27 El Niño](2026-11-24-el-nino-biodiversity-heat-forecast.qmd). See [Research](../research.qmd#early-warnings-for-biodiversity-under-climate-extremes) for more of the lab's work on climate extremes.
+
+## Coverage
+
+- [UConn Today: 'No Rest for the Wilted': How Will Species Fare After Consecutive Hottest Years on Record?](https://today.uconn.edu/2025/09/no-rest-for-the-wilted-how-will-species-fare-after-consecutive-hottest-years-on-record/)

@@ -598,6 +598,72 @@
   ],
   "volume": "2026"
  },
+ "10.1002/ecog.09092": {
+  "author": [
+   {
+    "family": "Serra\u2010Diaz",
+    "given": "Josep M."
+   },
+   {
+    "family": "Andrews",
+    "given": "Lauren C."
+   },
+   {
+    "family": "Pillet",
+    "given": "Michiel D."
+   },
+   {
+    "family": "Wilson",
+    "given": "Adam M."
+   },
+   {
+    "family": "Meyer",
+    "given": "Andreas Schwarz"
+   },
+   {
+    "family": "Trisos",
+    "given": "Christopher H."
+   },
+   {
+    "family": "Maitner",
+    "given": "Brian"
+   },
+   {
+    "family": "Urban",
+    "given": "Mark C."
+   },
+   {
+    "family": "Merow",
+    "given": "Cory"
+   }
+  ],
+  "container-title": [
+   "Ecography"
+  ],
+  "issue": "12",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "publisher": "Wiley",
+  "title": [
+   "A prediction of the global vertebrate biodiversity exposure to extreme heat under the expected 2026\u201327 El Ni\u00f1o"
+  ],
+  "volume": "2026"
+ },
  "10.1002/ppp3.10369": {
   "author": [
    {
@@ -21559,6 +21625,45 @@
   "publisher": "Zenodo",
   "title": "Dataset from A prediction of the global vertebrate biodiversity exposure to extreme heat under the expected 2026\u201327 El Ni\u00f1o"
  },
+ "10.5281/zenodo.24981801": {
+  "author": [
+   {
+    "family": "Maitner",
+    "given": "Brian S."
+   },
+   {
+    "family": "Pearse",
+    "given": "William D."
+   },
+   {
+    "family": "Roehrdanz",
+    "given": "Patrick R."
+   },
+   {
+    "family": "Rom\u00e1n-Palacios",
+    "given": "Cristian"
+   },
+   {
+    "family": "Violle",
+    "given": "Cyrille"
+   },
+   {
+    "family": "Enquist",
+    "given": "Brian J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     8
+    ]
+   ]
+  },
+  "publisher": "Zenodo",
+  "title": "Data for: Phylogenies capture functional diversity when branch lengths measure phenotypic change"
+ },
  "10.5281/zenodo.7272295": {
   "author": [
    {
@@ -21787,5 +21892,47 @@
   },
   "publisher": "OpenAlex",
   "title": "Plant trait and vegetation data along a 1314 m elevation gradient with fire history in Puna grasslands, Per\u00fa"
+ },
+ "10.64898/2026.12.08.772359": {
+  "author": [
+   {
+    "family": "Maitner",
+    "given": "Brian S."
+   },
+   {
+    "family": "Pearse",
+    "given": "William D."
+   },
+   {
+    "family": "Roehrdanz",
+    "given": "Patrick R."
+   },
+   {
+    "family": "Rom\u00e1n-Palacios",
+    "given": "Cristian"
+   },
+   {
+    "family": "Violle",
+    "given": "Cyrille"
+   },
+   {
+    "family": "Enquist",
+    "given": "Brian J."
+   }
+  ],
+  "container-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     10
+    ]
+   ]
+  },
+  "publisher": "openRxiv",
+  "title": [
+   "Phylogenies capture functional diversity when branch lengths measure phenotypic change"
+  ]
  }
 }

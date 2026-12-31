@@ -3,6 +3,11 @@
 Usage (from the repository root):
     python scripts/update_publications.py
 
+Optional: set the CROSSREF_MAILTO environment variable to a contact email
+address. Crossref asks API users to identify themselves and gives faster,
+more reliable service to those who do. The address is sent only to Crossref,
+in the User-Agent header. The script works without it.
+
 Uses only the Python standard library. Work titles and types come from ORCID;
 full citation details (authors, journal, volume, pages) come from doi.org.
 Preprints that were later published as journal articles are left out.
@@ -23,7 +28,7 @@ import urllib.request
 ORCID = "0000-0002-2118-9880"
 OUTPUT = "publications.qmd"
 CACHE = "scripts/publications_cache.json"  # saved citation details, so re-runs only fetch new DOIs
-CONTACT = "bmaitner@usf.edu"  # sent to Crossref, per their API etiquette
+CONTACT = os.environ.get("CROSSREF_MAILTO", "").strip()  # optional; sent only to Crossref, per their API etiquette
 EXCLUDE_DOIS = {  # DOIs to leave off the page (e.g., repository copies of a paper)
     "10.48548/pubdata-4153",  # repository copy of 10.1111/jvs.70098
     "10.1073/pnas.25049451221",  # mistyped DOI in a Web of Science import of 10.1073/pnas.2504945122
@@ -32,7 +37,7 @@ EXCLUDE_DOIS = {  # DOIs to leave off the page (e.g., repository copies of a pap
 LAB_MEMBERS = [("Maitner", "B"), ("Pillet", "M"), ("Grosscup", "J"), ("Diodato", "A")]
 MAX_AUTHORS = 8  # longer author lists are shortened with "et al."
 PREPRINT_SERVERS = {  # DOI prefix -> name (Crossref lists the publisher, not the server)
-    "10.1101": "bioRxiv", "10.21203": "Research Square", "10.22541": "Authorea",
+    "10.1101": "bioRxiv", "10.64898": "bioRxiv", "10.21203": "Research Square", "10.22541": "Authorea",
     "10.2139": "SSRN", "10.32942": "EcoEvoRxiv",
 }
 KEEP_FIELDS = ("title", "author", "container-title", "publisher", "volume", "issue", "page", "issued", "published-print")
@@ -40,9 +45,10 @@ PREPRINT_SOURCES = ("biorxiv", "research square", "ssrn", "authorea", "ecoevorxi
 
 
 def get_json(url, accept="application/json"):
-    req = urllib.request.Request(
-        url, headers={"Accept": accept, "User-Agent": f"MaitnerLab-site (mailto:{CONTACT})"}
-    )
+    agent = "publications-updater/1.0"
+    if CONTACT and urllib.parse.urlsplit(url).hostname == "api.crossref.org":
+        agent += f" (mailto:{CONTACT})"
+    req = urllib.request.Request(url, headers={"Accept": accept, "User-Agent": agent})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
 
@@ -78,7 +84,7 @@ def orcid_works():
 
 def csl(doi):
     """Citation metadata for a DOI: Crossref first, then doi.org (covers DataCite DOIs)."""
-    urls = [(f"https://api.crossref.org/works/{urllib.parse.quote(doi)}?mailto={CONTACT}", None),
+    urls = [(f"https://api.crossref.org/works/{urllib.parse.quote(doi)}", None),
             (f"https://doi.org/{doi}", "application/vnd.citationstyles.csl+json")]
     for url, accept in urls:
         for attempt in range(5):

@@ -17,7 +17,68 @@
 <width>144</width>
 </image>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Wed, 11 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 24 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Forecast: the 2026–27 El Niño and record heat for wildlife</title>
+  <link>https://maitnerlab.github.io/news/2026-11-24-el-nino-biodiversity-heat-forecast.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "2026–27 El Niño forecast: more than 4,000 vertebrate species predicted to face record heat",
+  "description": "A new forecast in Ecography predicts that 4,159 vertebrate species will face unprecedented heat during the 2026–27 El Niño, mostly in the Southern Hemisphere.",
+  "datePublished": "2026-11-24",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2026-11-24-el-nino-biodiversity-heat-forecast.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "A prediction of the global vertebrate biodiversity exposure to extreme heat under the expected 2026–27 El Niño",
+    "sameAs": "https://doi.org/10.1002/ecog.09092",
+    "isPartOf": {"@type": "Periodical", "name": "Ecography"}
+  }
+}
+</script>
+<p>A new paper with lab postdoc <a href="../people.html#michiel-mich-pillet">Mich Pillet</a> and <a href="../people.html#brian-maitner">Brian Maitner</a> as coauthors is out in <em>Ecography</em>: <a href="https://doi.org/10.1002/ecog.09092">A prediction of the global vertebrate biodiversity exposure to extreme heat under the expected 2026–27 El Niño</a>, led by Josep Serra-Diaz.</p>
+<p>Seasonal forecasts point to a strong El Niño developing through late 2026 and into 2027, potentially among the largest since records began in 1950. On top of ongoing warming, that threatens many species with temperatures outside anything recorded where they live. This paper is the first forecast made with the <a href="../news/2026-06-08-biodiversity-early-warning-system.html">biodiversity early warning system</a> we described in <em>Nature Climate Change</em> earlier this year.</p>
+<section id="the-forecast" class="level2">
+<h2 class="anchored" data-anchor-id="the-forecast">The forecast</h2>
+<p>The team combined NASA’s GEOS-S2S seasonal forecasts for May 2026 through February 2027 with range maps for vertebrate species. Each species’ heat threshold was set at the 99th percentile of monthly mean temperatures across its range from 1980 to 2024.</p>
+<p>The forecast predicts that:</p>
+<ul>
+<li><strong>4,159 species (17%)</strong> will face unprecedented temperatures across more than 30% of their range. Of these, 1,870 are species of conservation concern.</li>
+<li><strong>The Southern Hemisphere will see the most exposure</strong>, particularly the Amazon, subtropical Africa, Madagascar, and Australia.</li>
+<li><strong>Exposure will peak in the southern summer.</strong> January and February 2027 account for about 70% of the exposed species.</li>
+<li><strong>Amphibians and reptiles are most affected.</strong> 24% of amphibians and 15% of reptiles are predicted to be exposed, compared with 8% of mammals and 6% of birds.</li>
+</ul>
+</section>
+<section id="each-event-is-different" class="level2">
+<h2 class="anchored" data-anchor-id="each-event-is-different">Each event is different</h2>
+<p>Most of the species predicted to be exposed this time are not the ones predicted to be exposed during the last El Niño. Conservation responses that are calibrated only to past events may therefore be poorly targeted. That is the case for forecasting continuously: each forecast can direct monitoring and mitigation to the species and places at risk in the coming months.</p>
+<p>Because the forecast works with monthly temperatures, its predictions are best read as a signal of sustained heat that may reduce survival and reproduction, not as a prediction of specific die-offs. Whether exposed species are in fact harmed is something that monitoring over the coming months can test.</p>
+<p>For background, see our post on the <a href="../news/2026-06-08-biodiversity-early-warning-system.html">early warning system</a>, our study of <a href="../news/2025-08-25-hottest-year-biodiversity-risks.html">biodiversity in 2024, the hottest year on record</a>, and <a href="../research.html#early-warnings-for-biodiversity-under-climate-extremes">Research</a>.</p>
+</section>
+<section id="coverage" class="level2">
+<h2 class="anchored" data-anchor-id="coverage">Coverage</h2>
+<ul>
+<li><a href="https://www.eurekalert.org/news-releases/1154036">University at Buffalo, via EurekAlert: More than 4,000 species could face record-breaking heat during upcoming El Niño</a></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>publication</category>
+  <category>media coverage</category>
+  <guid>https://maitnerlab.github.io/news/2026-11-24-el-nino-biodiversity-heat-forecast.html</guid>
+  <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Cacti and severe drought, in Nature</title>
   <link>https://maitnerlab.github.io/news/2026-11-11-cacti-drought-nature.html</link>
@@ -106,6 +167,387 @@
   <guid>https://maitnerlab.github.io/news/2026-11-11-cacti-drought-nature.html</guid>
   <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
   <media:content url="https://maitnerlab.github.io/news/images/key-tree-cactus-pillet.jpg" medium="image" type="image/jpeg" height="192" width="144"/>
+</item>
+<item>
+  <title>An early warning system for biodiversity under extreme heat</title>
+  <link>https://maitnerlab.github.io/news/2026-06-08-biodiversity-early-warning-system.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "A global early warning system for biodiversity and extreme heat",
+  "description": "A new study in Nature Climate Change uses seasonal weather forecasts to predict, months in advance, which vertebrate species will be exposed to extreme heat.",
+  "datePublished": "2026-06-08",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2026-06-08-biodiversity-early-warning-system.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "A global early warning system for predicting exposure of biodiversity to extreme heat",
+    "sameAs": "https://doi.org/10.1038/s41558-026-02642-9",
+    "isPartOf": {"@type": "Periodical", "name": "Nature Climate Change"}
+  }
+}
+</script>
+<p>A new paper with Brian Maitner as a coauthor is out in <em>Nature Climate Change</em>: <a href="https://doi.org/10.1038/s41558-026-02642-9">A global early warning system for predicting exposure of biodiversity to extreme heat</a>, led by Josep Serra-Diaz of the Botanical Institute of Barcelona.</p>
+<p>Most predictions of how climate change will affect biodiversity look several decades ahead. That is useful for long-term policy, but it gives little guidance to people who need to decide what to monitor or protect this year. Early warning systems already exist for climate threats to people and infrastructure. Until now there was no equivalent for global biodiversity.</p>
+<section id="how-it-works" class="level2">
+<h2 class="anchored" data-anchor-id="how-it-works">How it works</h2>
+<p>The system combines two ingredients:</p>
+<ul>
+<li><strong>Seasonal weather forecasts</strong> from NASA’s GEOS-S2S prediction system, which are updated monthly and reach up to nine months ahead.</li>
+<li><strong>Each species’ thermal history</strong>: the range of monthly temperatures it has experienced across its geographic range in recent decades.</li>
+</ul>
+<p>A species is counted as exposed at a location when the forecast temperature there goes beyond the limits of that history. The system tracks two kinds of exposure. Annual exposure means temperatures beyond any monthly record where the species occurs, the kind of extreme that might cause die-offs. Monthly exposure means temperatures that are extreme for that time of year, which may signal subtler effects on sensitive life stages.</p>
+</section>
+<section id="what-the-2024-forecast-showed" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-2024-forecast-showed">What the 2024 forecast showed</h2>
+<p>The team tested the system on a forecast issued in May 2024, covering a period that turned out to be among the hottest on record. It predicted that:</p>
+<ul>
+<li>More than 3,500 of the 30,585 vertebrate species assessed would be substantially exposed to extreme temperatures, 1–2 months in advance on average.</li>
+<li>More than 1,250 of those were species of conservation concern.</li>
+<li>Mexico, Sub-Saharan Africa, and the Himalayas would face the highest threats.</li>
+<li>Amphibians and reptiles would be exposed across a much larger share of their ranges than birds, reflecting their smaller ranges and the narrow temperature ranges of tropical species.</li>
+<li>Many regions would have had three to five months of warning before exposure peaked.</li>
+</ul>
+<p>Early evidence suggests that exposure in these regions likely harmed some species’ populations. For example, die-offs of howler monkeys from heat were documented in southern Mexico in areas and months the forecast had flagged. More work is needed to formally link forecast exposure to ecological impacts.</p>
+</section>
+<section id="why-it-matters" class="level2">
+<h2 class="anchored" data-anchor-id="why-it-matters">Why it matters</h2>
+<p>Actions such as providing water during heat and drought, moving individuals to safer conditions, and supplemental feeding have all reduced the impacts of extreme weather on wildlife, but they take time to organize. Months of advance notice give managers a chance to monitor sensitive species and regions and to act before or during an extreme event. The system also ranks regions by predicted risk, to help direct limited resources.</p>
+<p>The system is now being used for real forecasts: see our post on the <a href="../news/2026-11-24-el-nino-biodiversity-heat-forecast.html">predicted effects of the 2026–27 El Niño</a>. It builds on our earlier study showing that in 2024, the hottest year on record, <a href="../news/2025-08-25-hottest-year-biodiversity-risks.html">one in six vertebrate species was exposed to unprecedented heat</a>. See <a href="../research.html#early-warnings-for-biodiversity-under-climate-extremes">Research</a> for more on the lab’s work on climate extremes.</p>
+</section>
+<section id="coverage" class="level2">
+<h2 class="anchored" data-anchor-id="coverage">Coverage</h2>
+<p><em>Press releases</em></p>
+<ul>
+<li><a href="https://today.uconn.edu/2026/07/new-global-early-warning-system-forecasts-biodiversity-exposure-to-extreme-heat/">UConn Today: New Global Early Warning System Forecasts Biodiversity Exposure to Extreme Heat</a></li>
+<li><a href="https://www.eurekalert.org/news-releases/1131454">University at Buffalo, via EurekAlert: New global early warning system forecasts biodiversity exposure to extreme heat months ahead</a></li>
+</ul>
+<p><em>In the news</em></p>
+<ul>
+<li><a href="https://insideclimatenews.org/news/09062026/todays-climate-heat-wildlife-forecast/">Inside Climate News: Heat Is Killing Wildlife Across the Animal Kingdom. A New Forecasting Tool May Help.</a></li>
+<li><a href="https://www.bizcommunity.com/article/uct-develops-worlds-first-early-biodiversity-heat-warning-system-842873a">Bizcommunity: UCT develops world’s first early biodiversity heat warning system</a> (South Africa)</li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>publication</category>
+  <guid>https://maitnerlab.github.io/news/2026-06-08-biodiversity-early-warning-system.html</guid>
+  <pubDate>Mon, 08 Jun 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>BIEN: open tools and data for the world’s plants</title>
+  <link>https://maitnerlab.github.io/news/2026-03-24-bien-biodiversity-informatics.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "BIEN: open tools and data for the world's plants",
+  "description": "A new paper in Methods in Ecology and Evolution describes the Botanical Information and Ecology Network (BIEN): open-source tools and a global database of plant occurrences, traits and ranges.",
+  "datePublished": "2026-03-24",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2026-03-24-bien-biodiversity-informatics.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "BIEN: A biodiversity informatics ecosystem advancing open and reproducible workflows for plant observation, plot and trait data",
+    "sameAs": "https://doi.org/10.1111/2041-210x.70274",
+    "isPartOf": {"@type": "Periodical", "name": "Methods in Ecology and Evolution"}
+  }
+}
+</script>
+<p>The paper describing the <a href="https://bien.nceas.ucsb.edu/bien/">Botanical Information and Ecology Network (BIEN)</a> is out in <em>Methods in Ecology and Evolution</em>: <a href="https://doi.org/10.1111/2041-210x.70274">BIEN: A biodiversity informatics ecosystem advancing open and reproducible workflows for plant observation, plot and trait data</a>. It was led by Brian Enquist and Brad Boyle, with Brian Maitner, lab postdoc <a href="../people.html#michiel-mich-pillet">Mich Pillet</a>, and many colleagues.</p>
+<p>Biodiversity data are growing fast, but they are scattered across sources, use inconsistent taxonomic and geographic names, and contain many errors. That makes them hard to combine and easy to draw biased conclusions from. BIEN began as a series of working groups in 2009 and has grown into an effort involving more than 50 scientists and data specialists. It tackles the problem in two ways.</p>
+<section id="open-source-tools-for-cleaning-biodiversity-data" class="level2">
+<h2 class="anchored" data-anchor-id="open-source-tools-for-cleaning-biodiversity-data">Open-source tools for cleaning biodiversity data</h2>
+<p>Every record that enters BIEN passes through four services, which can also be used on their own with any dataset:</p>
+<ul>
+<li><strong>Taxonomic Name Resolution Service (TNRS)</strong>: corrects misspellings and updates outdated plant names to currently accepted ones.</li>
+<li><strong>Geographic Name Resolution Service (GNRS)</strong>: standardizes the names of countries, states, and counties.</li>
+<li><strong>Geocoordinate Validation Service (GVS)</strong>: flags coordinate errors, including points that are really the centroid of a country or state.</li>
+<li><strong>Native Species Resolver (NSR)</strong>: flags whether a species is native or introduced where it was recorded.</li>
+</ul>
+<p>Each is available as a web application, an API, and an R package, so they can be used with or without coding.</p>
+</section>
+<section id="why-cleaning-matters" class="level2">
+<h2 class="anchored" data-anchor-id="why-cleaning-matters">Why cleaning matters</h2>
+<p>The paper reports how much these steps change the data:</p>
+<ul>
+<li>A third (33%) of incoming records had non-standard plant names because of synonyms or misspellings. TNRS resolved about 85% of them.</li>
+<li>Before standardization, fewer than 16% of records matched geographic naming standards exactly. Afterward, nearly 95% did.</li>
+<li>Overall, 44% of occurrence records lacked a proper taxonomic name or accurate coordinates, 36% were non-native or of unknown native status, and 1.3% were cultivated plants.</li>
+</ul>
+<p>Records are flagged, not deleted, so users can filter the data to suit their own question.</p>
+</section>
+<section id="an-integrated-global-database-of-plants" class="level2">
+<h2 class="anchored" data-anchor-id="an-integrated-global-database-of-plants">An integrated global database of plants</h2>
+<p>BIEN version 4.2 brings together:</p>
+<ul>
+<li><strong>284,466,171 observation records</strong>, up from 81 million in the first public release in 2017. They come from herbarium specimens, ecological plots and surveys, and citizen science such as iNaturalist, with data from more than 1,000 contributors and 804 herbaria.</li>
+<li><strong>More than 25 million trait records</strong> covering 54 plant traits, such as plant height, seed mass, and wood density. This is the most extensive standardized compilation for land plants so far.</li>
+<li><strong>Geographic ranges for more than 250,000 species.</strong></li>
+</ul>
+<p>The paper presents the workflow, the database, and several use cases, including new estimates of total plant species richness and global maps of plant biodiversity.</p>
+</section>
+<section id="using-bien" class="level2">
+<h2 class="anchored" data-anchor-id="using-bien">Using BIEN</h2>
+<p>All of this is available from R. The lab maintains the <code>BIEN</code> package and R interfaces to TNRS, GNRS, GVS, and NSR; see <a href="../software.html">Software</a> for links, and <a href="../research.html#open-biodiversity-data-and-software">Research</a> for how we use these data. The paper is open access.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>publication</category>
+  <category>software</category>
+  <guid>https://maitnerlab.github.io/news/2026-03-24-bien-biodiversity-informatics.html</guid>
+  <pubDate>Tue, 24 Mar 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>The world’s forests are shifting toward fast-growing trees</title>
+  <link>https://maitnerlab.github.io/news/2026-01-28-tree-functional-shifts-nature-plants.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "The world's forests are shifting toward fast-growing trees",
+  "description": "A study of 31,001 tree species in Nature Plants finds that native extinctions and alien naturalizations are pushing tree communities toward fast-growing, resource-demanding species.",
+  "datePublished": "2026-01-28",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2026-01-28-tree-functional-shifts-nature-plants.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "Global functional shifts in trees driven by alien naturalization and native extinction",
+    "sameAs": "https://doi.org/10.1038/s41477-025-02207-2",
+    "isPartOf": {"@type": "Periodical", "name": "Nature Plants"}
+  }
+}
+</script>
+<p>A new paper with Brian Maitner as a coauthor is out in <em>Nature Plants</em>: <a href="https://doi.org/10.1038/s41477-025-02207-2">Global functional shifts in trees driven by alien naturalization and native extinction</a>, led by Wen-Yong Guo, with Jens-Christian Svenning of Aarhus University as senior author.</p>
+<p>Human activities are driving two changes in the world’s trees at once: native species are going extinct, and introduced species are becoming naturalized in new places. The study analyzed the functional traits and environmental niches of 31,001 tree species worldwide, comparing naturalized, threatened, and non-threatened species, and projected how tree communities will change as both processes intensify.</p>
+<p>The main findings:</p>
+<ul>
+<li><strong>Faster-growing forests.</strong> Future tree-rich ecosystems are projected to be increasingly dominated by fast-growing species that use resources heavily, while slow-growing, conservative species face greater extinction risk. The fast growers tend to have light leaves and low-density wood; the slow growers at risk tend to be long-lived trees with thick leaves and dense wood.</li>
+<li><strong>Naturalized species are generalists.</strong> They occupy broader functional and environmental spaces and thrive in colder and more variable climates.</li>
+<li><strong>Threatened species are specialists.</strong> They are more specialized to warm, stable, and nutrient-rich environments.</li>
+<li><strong>Gains and losses are not symmetric.</strong> Naturalizations expand local functional diversity, but their fast-growth strategies could reduce long-term ecosystem stability. Extinctions shrink functional and environmental trait space, especially in climatically variable regions.</li>
+</ul>
+<p>A global shift toward faster-growing tree communities is likely to affect carbon storage and biodiversity. The authors stress the need to safeguard slow-growing species and to limit the dominance of fast-growing ones.</p>
+<section id="coverage" class="level2">
+<h2 class="anchored" data-anchor-id="coverage">Coverage</h2>
+<p><em>Press releases</em></p>
+<ul>
+<li><a href="https://bio.au.dk/en/about-biology/news-and-events/show/artikel/hurtigvoksende-traeer-tager-over-i-fremtidens-skove-og-saetter-biodiversiteten-under-pres">Aarhus University: Fast-growing trees are taking over the forests of the future and putting biodiversity and climate resilience under pressure</a> (also on <a href="https://www.eurekalert.org/news-releases/1114183">EurekAlert</a>)</li>
+<li><a href="https://www.creaf.cat/en/articles/fast-growing-trees-are-taking-over-forests-future-jeopardizing-biodiversity-and-climate-resilience">CREAF: Fast-growing trees are taking over the forests of the future, jeopardizing biodiversity and climate resilience</a></li>
+</ul>
+<p><em>In the news</em></p>
+<ul>
+<li><a href="https://sciencedaily.com/releases/2026/02/260208233836.htm">ScienceDaily: Forests are changing fast and scientists are deeply concerned</a></li>
+</ul>
+<p>See <a href="../research.html#functional-traits-from-plots-to-the-planet">Research</a> for more of the lab’s work on plant functional traits and <a href="../research.html#biological-invasions">biological invasions</a>.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>publication</category>
+  <guid>https://maitnerlab.github.io/news/2026-01-28-tree-functional-shifts-nature-plants.html</guid>
+  <pubDate>Wed, 28 Jan 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Species distribution models for rare and poorly sampled species</title>
+  <link>https://maitnerlab.github.io/news/2026-01-21-species-distribution-models-small-samples.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Species distribution models for rare and poorly sampled species",
+  "description": "A new paper in Ecography tests species distribution modeling methods built for small sample sizes and compares them with MaxEnt.",
+  "datePublished": "2026-01-21",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2026-01-21-species-distribution-models-small-samples.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "Flexible methods for species distribution modeling with small samples",
+    "sameAs": "https://doi.org/10.1002/ecog.08112",
+    "isPartOf": {"@type": "Periodical", "name": "Ecography"}
+  }
+}
+</script>
+<p>A new paper led by <a href="../people.html#brian-maitner">Brian Maitner</a> is out in <em>Ecography</em>: <a href="https://doi.org/10.1002/ecog.08112">Flexible methods for species distribution modeling with small samples</a>, with Robert Richards, Ben Carlson, John Drake, and Cory Merow.</p>
+<p>Species distribution models (SDMs) predict where species live or could live, and they are widely used in ecological research and conservation decisions. But current methods often perform poorly for rare or poorly sampled species. Those are most of the species on Earth, and most of the ones of greatest conservation concern. Plants show the scale of the problem: of roughly 293,000 plant species with usable occurrence records in the <a href="../news/2026-03-24-bien-biodiversity-informatics.html">BIEN database</a>, only about 112,000 (38%) have more than 10 unique records.</p>
+<p>We evaluated three modeling approaches designed for data-deficient situations: plug-and-play modeling, density-ratio modeling, and environmental-range modeling. We compared the algorithms within them against the widely used maximum entropy (MaxEnt) model, and tested the results against independent presence–absence data for 226 species, 34 of which had 20 or fewer occurrence records.</p>
+<p>What we found:</p>
+<ul>
+<li><strong>No algorithm was best in all situations.</strong> MaxEnt performed best on average, but one or more of the other algorithms outperformed it in 72% of cases.</li>
+<li><strong>For data-poor species, many methods do about as well as MaxEnt.</strong> For species with 20 or fewer occurrences, 24 of the algorithms had AUC distributions not significantly different from MaxEnt’s, and range-bagging, a simple method that estimates the limits of a species’ niche, had the highest median AUC.</li>
+<li><strong>The algorithms trade off sensitivity and specificity differently.</strong> When thresholded to predict presence or absence, their outputs spanned a wide sensitivity–specificity gradient.</li>
+<li><strong>Performance on training data is an uneven guide.</strong> Specificity and prediction accuracy on training data were strongly correlated with performance on independent data, but AUC and sensitivity were only weakly correlated. For just 22% of species, the same model performed best on both.</li>
+<li><strong>Ensembles help.</strong> Combining algorithms that span the sensitivity–specificity gradient can represent model disagreement for poorly sampled species and improve predictions.</li>
+</ul>
+<p>In practice, this means there is no single best method for rare species, and picking a winner by cross-validation is unreliable when records are few. Using several complementary methods together is the safer course.</p>
+<p>The methods are implemented in the <code>S4DM</code> R package, available from <a href="https://cran.r-project.org/package=S4DM">CRAN</a> and <a href="https://github.com/bmaitner/S4DM">GitHub</a>. See <a href="../software.html">Software</a> for our other packages, and <a href="../research.html#mapping-the-species-we-know-least-about">Research</a> for more of our work on rare species. The paper is open access.</p>
+
+
+
+ ]]></description>
+  <category>publication</category>
+  <category>software</category>
+  <guid>https://maitnerlab.github.io/news/2026-01-21-species-distribution-models-small-samples.html</guid>
+  <pubDate>Wed, 21 Jan 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>The hottest year on record and global biodiversity</title>
+  <link>https://maitnerlab.github.io/news/2025-08-25-hottest-year-biodiversity-risks.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "2024, the hottest year on record, exposed one in six vertebrate species to unprecedented heat",
+  "description": "A study in PNAS finds that in 2024 one in six vertebrate species was exposed to unprecedented heat across more than a quarter of its range.",
+  "datePublished": "2025-08-25",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2025-08-25-hottest-year-biodiversity-risks.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "Hottest year in recorded history compounds global biodiversity risks",
+    "sameAs": "https://doi.org/10.1073/pnas.2504945122",
+    "isPartOf": {"@type": "Periodical", "name": "Proceedings of the National Academy of Sciences"}
+  }
+}
+</script>
+<p>A paper by Cory Merow, Brian Maitner, and colleagues is out in <em>PNAS</em>: <a href="https://doi.org/10.1073/pnas.2504945122">Hottest year in recorded history compounds global biodiversity risks</a>.</p>
+<p>2024 was the hottest year on record. Species can decline sharply after a single year of extreme weather, yet most assessments of climate risk to biodiversity look decades ahead. This study is a rapid assessment of the year just past: where, and for which species, did 2024 bring heat beyond anything in their recorded experience?</p>
+<section id="how-we-measured-exposure" class="level2">
+<h2 class="anchored" data-anchor-id="how-we-measured-exposure">How we measured exposure</h2>
+<p>For each of 33,776 terrestrial vertebrate species, we worked out its thermal history: the warmest annual temperatures recorded anywhere in its range between 1940 and 2023. A species was counted as exposed wherever 2024 was hotter than that. Species exposed across more than a quarter of their range were classed as highly exposed.</p>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<ul>
+<li><strong>One in six species was highly exposed.</strong> That is 5,368 species (15.9%), 68% more than in 2023, which had itself broken the previous record.</li>
+<li><strong>The same species keep getting hit.</strong> 81% of the species highly exposed in 2023 were exposed again in 2024, and exposure in 2023 was by far the best predictor of where exposure occurred in 2024. Repeated exposure may compound the harm.</li>
+<li><strong>Amphibians and reptiles were hit hardest.</strong> 30% of amphibians and 21% of reptiles were highly exposed, compared with 11% of mammals and 6% of birds.</li>
+<li><strong>Exposure was concentrated in the tropics.</strong> 85% of highly exposed species live only in the tropics, and 91% have small ranges. Nine of the ten ecoregions with the most highly exposed species were in the Neotropics, led by the Southwest Amazon moist forests.</li>
+<li><strong>Widespread species were exposed for the first time.</strong> In 2023, no wide-ranging species was exposed across more than 10% of its range. In 2024, 676 were.</li>
+<li><strong>The trend is recent.</strong> The seven worst years for exposure have all occurred in the last decade.</li>
+</ul>
+</section>
+<section id="what-exposure-does-and-doesnt-tell-us" class="level2">
+<h2 class="anchored" data-anchor-id="what-exposure-does-and-doesnt-tell-us">What exposure does and doesn’t tell us</h2>
+<p>Exposure is not the same as harm. These estimates could understate risk for species that are locally adapted or respond to factors other than temperature, and overstate it for species that can retreat to cooler microhabitats. What exposure provides is a transparent, species-specific first step that can be applied worldwide, to show where monitoring is most urgently needed. Even where no immediate declines are seen, the effects of extreme years could surface as losses years later.</p>
+<p>The same approach now runs ahead of time: see our posts on the <a href="../news/2026-06-08-biodiversity-early-warning-system.html">early warning system for biodiversity</a> that forecasts exposure months in advance, and on <a href="../news/2026-11-24-el-nino-biodiversity-heat-forecast.html">what it predicts for the 2026–27 El Niño</a>. See <a href="../research.html#early-warnings-for-biodiversity-under-climate-extremes">Research</a> for more of the lab’s work on climate extremes.</p>
+</section>
+<section id="coverage" class="level2">
+<h2 class="anchored" data-anchor-id="coverage">Coverage</h2>
+<ul>
+<li><a href="https://today.uconn.edu/2025/09/no-rest-for-the-wilted-how-will-species-fare-after-consecutive-hottest-years-on-record/">UConn Today: ‘No Rest for the Wilted’: How Will Species Fare After Consecutive Hottest Years on Record?</a></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>publication</category>
+  <guid>https://maitnerlab.github.io/news/2025-08-25-hottest-year-biodiversity-risks.html</guid>
+  <pubDate>Mon, 25 Aug 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Most of the world’s tree species face climates new to them</title>
+  <link>https://maitnerlab.github.io/news/2025-06-23-tree-diversity-novel-climates.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Most of the world's tree species face climates new to them",
+  "description": "A study of 32,089 tree species in PNAS finds that by 2100 most will be exposed to climate zones they do not currently occupy in part of their range.",
+  "datePublished": "2025-06-23",
+  "mainEntityOfPage": "https://maitnerlab.github.io/news/2025-06-23-tree-diversity-novel-climates.html",
+  "author": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Maitner Lab", "url": "https://maitnerlab.github.io/"},
+  "about": {
+    "@type": "ScholarlyArticle",
+    "name": "High tree diversity exposed to unprecedented macroclimatic conditions even under minimal anthropogenic climate change",
+    "sameAs": "https://doi.org/10.1073/pnas.2420059122",
+    "isPartOf": {"@type": "Periodical", "name": "Proceedings of the National Academy of Sciences"}
+  }
+}
+</script>
+<p>A paper with Brian Maitner as a coauthor is out in <em>PNAS</em>: <a href="https://doi.org/10.1073/pnas.2420059122">High tree diversity exposed to unprecedented macroclimatic conditions even under minimal anthropogenic climate change</a>, led by Coline Boonman.</p>
+<p>As the climate changes, the broad climate zone of a place can shift, for example from temperate to arid. When that happens across part of a tree species’ range, the species finds itself in a type of climate it does not currently occupy anywhere. Shifts like this may trigger changes in whole biomes and disrupt ecosystems.</p>
+<p>The study mapped the ranges of 32,089 tree species worldwide and asked how much of each range is projected to shift, by 2100, into a climate zone the species does not occupy today.</p>
+<section id="what-the-study-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-study-found">What the study found</h2>
+<p>Under a high-emissions scenario (about 4 °C of warming):</p>
+<ul>
+<li>On average, 69% of species are predicted to experience such a shift in at least 10% of their range.</li>
+<li>14% of species face exposure across more than half of their range.</li>
+<li>Most species therefore keep substantial climate refugia: parts of their current range where the climate zone does not change.</li>
+<li>Even so, large regions are predicted to see severe exposure of their local tree diversity, including much of Eurasia, the northwestern United States and Canada, northern Chile, and the Amazon Delta.</li>
+</ul>
+<p>Under a moderate scenario (about 2 °C of warming), high exposure of tree diversity is mostly restricted to the taiga of the Northern Hemisphere.</p>
+</section>
+<section id="why-these-are-conservative-estimates" class="level2">
+<h2 class="anchored" data-anchor-id="why-these-are-conservative-estimates">Why these are conservative estimates</h2>
+<p>The analysis looks only at broad climate zones. It does not include other pressures such as land-use change, or interactions among species, so the real risks are likely higher.</p>
+<p>Knowing which species and regions are most exposed helps target conservation: monitoring whether species are holding steady, protecting climate refugia, and, where appropriate, helping species move to suitable areas.</p>
+<p>See <a href="../research.html#early-warnings-for-biodiversity-under-climate-extremes">Research</a> for more of the lab’s work on climate change and biodiversity, and our post on how <a href="../news/2026-01-28-tree-functional-shifts-nature-plants.html">extinctions and introductions are shifting the world’s trees toward fast-growing species</a>.</p>
+</section>
+<section id="coverage" class="level2">
+<h2 class="anchored" data-anchor-id="coverage">Coverage</h2>
+<ul>
+<li><a href="https://www.usf.edu/arts-sciences/news/2025/what-the-trees-are-telling-us-usf-professor-uses-data-to-identify-threats-to-tree-diversity.aspx">USF College of Arts and Sciences: What the trees are telling us: USF professor uses data to identify threats to tree diversity</a></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>publication</category>
+  <category>media coverage</category>
+  <guid>https://maitnerlab.github.io/news/2025-06-23-tree-diversity-novel-climates.html</guid>
+  <pubDate>Mon, 23 Jun 2025 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

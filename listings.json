@@ -2,13 +2,27 @@
   {
     "listing": "/news.html",
     "items": [
-      "/news/2026-11-11-cacti-drought-nature.html"
+      "/news/2026-11-24-el-nino-biodiversity-heat-forecast.html",
+      "/news/2026-11-11-cacti-drought-nature.html",
+      "/news/2026-06-08-biodiversity-early-warning-system.html",
+      "/news/2026-03-24-bien-biodiversity-informatics.html",
+      "/news/2026-01-28-tree-functional-shifts-nature-plants.html",
+      "/news/2026-01-21-species-distribution-models-small-samples.html",
+      "/news/2025-08-25-hottest-year-biodiversity-risks.html",
+      "/news/2025-06-23-tree-diversity-novel-climates.html"
     ]
   },
   {
     "listing": "/index.html",
     "items": [
-      "/news/2026-11-11-cacti-drought-nature.html"
+      "/news/2026-11-24-el-nino-biodiversity-heat-forecast.html",
+      "/news/2026-11-11-cacti-drought-nature.html",
+      "/news/2026-06-08-biodiversity-early-warning-system.html",
+      "/news/2026-03-24-bien-biodiversity-informatics.html",
+      "/news/2026-01-28-tree-functional-shifts-nature-plants.html",
+      "/news/2026-01-21-species-distribution-models-small-samples.html",
+      "/news/2025-08-25-hottest-year-biodiversity-risks.html",
+      "/news/2025-06-23-tree-diversity-novel-climates.html"
     ]
   }
 ]
